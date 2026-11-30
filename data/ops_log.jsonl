@@ -3060,3 +3060,10 @@
 {"at": "2026-11-30T04:11:32Z", "error": "challenge: HTTP 202 empty body (WAF JavaScript challenge)", "event": "clarity_version_failed", "source_id": "macomb_clarity_enr"}
 {"at": "2026-11-30T04:11:36Z", "errors": [], "event": "npr_ap_pull", "new_calls": 0, "result_rows": 0, "retractions": 0, "source_id": "results_ap_via_npr"}
 {"at": "2026-11-30T04:11:37Z", "errors": [], "event": "totalvote_pull", "records": 0, "source_id": "enr_wayne_totalvote"}
+{"at": "2026-11-30T16:10:57Z", "changes": 0, "entries": 35, "event": "ratings_pull", "link_only_skipped": 0, "page_date": "2026-10-29", "snapshot": "ratings_ie_senate:2026-11-30T16:10:57Z:e3c797af9587", "source_id": "ratings_ie_senate", "stored": 0}
+{"at": "2026-11-30T16:10:58Z", "changes": 0, "entries": 36, "event": "ratings_pull", "link_only_skipped": 0, "page_date": "2026-10-29", "snapshot": "ratings_ie_governor:2026-11-30T16:10:58Z:f6267a0bcfa4", "source_id": "ratings_ie_governor", "stored": 0}
+{"at": "2026-11-30T16:11:00Z", "changes": 0, "entries": 435, "event": "ratings_pull", "link_only_skipped": 422, "page_date": "2026-10-29", "snapshot": "ratings_ie_house:2026-11-30T16:11:00Z:db3b05b79dad", "source_id": "ratings_ie_house", "stored": 0}
+{"at": "2026-11-30T16:11:12Z", "event": "nc_s3_pull", "last_modified": "Mon, 30 Nov 2026 14:03:04 GMT", "records": 760, "snapshot": "enr_nc_s3_results:2026-11-30T16:11:10Z:7a81f2d016db", "source_id": "enr_nc_s3_results"}
+{"at": "2026-11-30T16:11:13Z", "error": "challenge: HTTP 202 empty body (WAF JavaScript challenge)", "event": "clarity_version_failed", "source_id": "macomb_clarity_enr"}
+{"at": "2026-11-30T16:11:17Z", "errors": [], "event": "npr_ap_pull", "new_calls": 0, "result_rows": 81, "retractions": 0, "source_id": "results_ap_via_npr"}
+{"at": "2026-11-30T16:11:19Z", "errors": [], "event": "totalvote_pull", "records": 0, "source_id": "enr_wayne_totalvote"}
