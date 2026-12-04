@@ -3095,3 +3095,13 @@
 {"at": "2026-12-03T04:54:39Z", "error": "challenge: HTTP 202 empty body (WAF JavaScript challenge)", "event": "clarity_version_failed", "source_id": "macomb_clarity_enr"}
 {"at": "2026-12-03T04:54:43Z", "errors": [], "event": "npr_ap_pull", "new_calls": 0, "result_rows": 118, "retractions": 0, "source_id": "results_ap_via_npr"}
 {"at": "2026-12-03T04:54:46Z", "errors": [], "event": "totalvote_pull", "records": 0, "source_id": "enr_wayne_totalvote"}
+{"added": 269, "at": "2026-12-04T05:53:41Z", "event": "votehub_pull", "in_feed": 6158, "mapped": 2773, "snapshot": "polls_votehub_api:2026-12-04T05:53:41Z:79e131b52d32", "source_id": "polls_votehub_api"}
+{"at": "2026-12-04T05:53:42Z", "changes": 0, "entries": 35, "event": "ratings_pull", "link_only_skipped": 0, "page_date": "2026-10-29", "snapshot": "ratings_ie_senate:2026-12-04T05:53:42Z:e3c797af9587", "source_id": "ratings_ie_senate", "stored": 0}
+{"at": "2026-12-04T05:53:44Z", "changes": 0, "entries": 36, "event": "ratings_pull", "link_only_skipped": 0, "page_date": "2026-10-29", "snapshot": "ratings_ie_governor:2026-12-04T05:53:44Z:f6267a0bcfa4", "source_id": "ratings_ie_governor", "stored": 0}
+{"at": "2026-12-04T05:53:45Z", "changes": 0, "entries": 435, "event": "ratings_pull", "link_only_skipped": 422, "page_date": "2026-10-29", "snapshot": "ratings_ie_house:2026-12-04T05:53:45Z:db3b05b79dad", "source_id": "ratings_ie_house", "stored": 0}
+{"at": "2026-12-04T05:53:55Z", "ballot_items": 145, "election": "nov2026", "event": "enhanced_voting_pull", "is_official": false, "parse_status": "ok", "records": 292, "snapshot": "enr_id_ev:2026-12-04T05:53:55Z:2894477dd190", "source_id": "enr_id_ev", "total_record_count": 145}
+{"at": "2026-12-04T05:54:01Z", "ballot_items": 173, "election": "20261103", "event": "enhanced_voting_pull", "is_official": true, "parse_status": "ok", "records": 468, "snapshot": "enr_wa_ev:2026-12-04T05:54:00Z:314206762703", "source_id": "enr_wa_ev", "total_record_count": 173}
+{"at": "2026-12-04T05:54:02Z", "event": "nc_s3_unchanged", "source_id": "enr_nc_s3_results"}
+{"at": "2026-12-04T05:54:03Z", "error": "challenge: HTTP 202 empty body (WAF JavaScript challenge)", "event": "clarity_version_failed", "source_id": "macomb_clarity_enr"}
+{"at": "2026-12-04T05:54:07Z", "errors": [], "event": "npr_ap_pull", "new_calls": 1, "result_rows": 90, "retractions": 0, "source_id": "results_ap_via_npr"}
+{"at": "2026-12-04T05:54:09Z", "errors": [], "event": "totalvote_pull", "records": 0, "source_id": "enr_wayne_totalvote"}
