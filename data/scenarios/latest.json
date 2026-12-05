@@ -1,6 +1,6 @@
 {
  "_layer": "scenarios",
- "built_at": "2026-12-04T22:29:57Z",
+ "built_at": "2026-12-05T03:50:52Z",
  "disclaimer": "Scenarios layer: model estimates built from the polls and ratings layers. Not a call, not a result, never written to results or calls.",
  "n_sims": 10000,
  "seed": 20261103,
@@ -243,11 +243,11 @@
    "state": "IA",
    "region": "Midwest",
    "holder_party": "R",
-   "mu": -0.34,
+   "mu": -0.25,
    "s_race": 3.2,
    "basis": "polls+rating",
-   "poll_margin": -0.4,
-   "n_polls": 12,
+   "poll_margin": -0.3,
+   "n_polls": 11,
    "rating_label": "Toss-up",
    "rating_rater": "Cook Political Report",
    "rating_date": "2026-10-20",
@@ -355,11 +355,11 @@
    "state": "ME",
    "region": "Northeast",
    "holder_party": "R",
-   "mu": 3.76,
+   "mu": 3.68,
    "s_race": 3.2,
    "basis": "polls+rating",
    "poll_margin": 4.6,
-   "n_polls": 9,
+   "n_polls": 8,
    "rating_label": "Toss-up",
    "rating_rater": "Cook Political Report",
    "rating_date": "2026-10-20",
@@ -1391,11 +1391,11 @@
    "state": "ME",
    "region": "Northeast",
    "holder_party": "D",
-   "mu": 10.83,
+   "mu": 10.84,
    "s_race": 3.2,
    "basis": "polls+rating",
-   "poll_margin": 9.9,
-   "n_polls": 9,
+   "poll_margin": 9.8,
+   "n_polls": 8,
    "rating_label": "Solid D",
    "rating_rater": "Cook Political Report",
    "rating_date": "2026-10-27",
@@ -1531,11 +1531,11 @@
    "state": "NE",
    "region": "Midwest",
    "holder_party": "R",
-   "mu": -4.27,
-   "s_race": 4.27,
+   "mu": -4.24,
+   "s_race": 4.86,
    "basis": "polls+rating",
    "poll_margin": -4.4,
-   "n_polls": 4,
+   "n_polls": 3,
    "rating_label": "Lean R",
    "rating_rater": "Cook Political Report",
    "rating_date": "2026-10-27",
@@ -1643,11 +1643,11 @@
    "state": "NY",
    "region": "Northeast",
    "holder_party": "D",
-   "mu": 15.18,
-   "s_race": 4.86,
+   "mu": 15.55,
+   "s_race": 5.85,
    "basis": "polls+rating",
-   "poll_margin": 15.3,
-   "n_polls": 3,
+   "poll_margin": 16.1,
+   "n_polls": 2,
    "rating_label": "Solid D",
    "rating_rater": "Cook Political Report",
    "rating_date": "2026-10-27",
@@ -1671,11 +1671,11 @@
    "state": "OH",
    "region": "Midwest",
    "holder_party": "R",
-   "mu": 4.35,
+   "mu": 4.26,
    "s_race": 3.2,
    "basis": "polls+rating",
-   "poll_margin": 4.4,
-   "n_polls": 13,
+   "poll_margin": 4.3,
+   "n_polls": 12,
    "rating_label": "Lean D",
    "rating_rater": "Cook Political Report",
    "rating_date": "2026-10-27",
@@ -2322,7 +2322,7 @@
   }
  ],
  "excluded": [],
- "inputs_hash": "f7530d048c0f",
+ "inputs_hash": "188c5b82af61",
  "house_baselines": {
   "districts_with_2024_on_2026_lines_baseline": 0,
   "districts_with_public_rating": 13,
@@ -2456,15 +2456,15 @@
      "race": "us-senate-IA",
      "office": "senate",
      "state": "IA",
-     "p_dem": 0.476,
-     "margin_mean": -0.3,
+     "p_dem": 0.484,
+     "margin_mean": -0.2,
      "margin_p10_p50_p90": [
       -5.8,
       -0.2,
-      5.2
+      5.3
      ],
      "basis": "polls+rating",
-     "mu": -0.34,
+     "mu": -0.25,
      "s_race": 3.2
     },
     {
@@ -2516,15 +2516,15 @@
      "race": "us-senate-ME",
      "office": "senate",
      "state": "ME",
-     "p_dem": 0.806,
-     "margin_mean": 3.8,
+     "p_dem": 0.8,
+     "margin_mean": 3.7,
      "margin_p10_p50_p90": [
-      -1.8,
+      -1.9,
       3.7,
-      9.4
+      9.3
      ],
      "basis": "polls+rating",
-     "mu": 3.76,
+     "mu": 3.68,
      "s_race": 3.2
     },
     {
@@ -3075,11 +3075,11 @@
      "margin_mean": 10.8,
      "margin_p10_p50_p90": [
       5.2,
-      10.7,
+      10.8,
       16.4
      ],
      "basis": "polls+rating",
-     "mu": 10.83,
+     "mu": 10.84,
      "s_race": 3.2
     },
     {
@@ -3146,16 +3146,16 @@
      "race": "gov-NE",
      "office": "governor",
      "state": "NE",
-     "p_dem": 0.207,
-     "margin_mean": -4.3,
+     "p_dem": 0.232,
+     "margin_mean": -4.2,
      "margin_p10_p50_p90": [
-      -11.0,
+      -11.6,
       -4.2,
-      2.3
+      3.0
      ],
      "basis": "polls+rating",
-     "mu": -4.27,
-     "s_race": 4.27
+     "mu": -4.24,
+     "s_race": 4.86
     },
     {
      "race": "gov-NV",
@@ -3206,30 +3206,30 @@
      "race": "gov-NY",
      "office": "governor",
      "state": "NY",
-     "p_dem": 0.996,
-     "margin_mean": 15.2,
+     "p_dem": 0.991,
+     "margin_mean": 15.5,
      "margin_p10_p50_p90": [
-      7.9,
-      15.2,
-      22.3
+      7.1,
+      15.5,
+      23.8
      ],
      "basis": "polls+rating",
-     "mu": 15.18,
-     "s_race": 4.86
+     "mu": 15.55,
+     "s_race": 5.85
     },
     {
      "race": "gov-OH",
      "office": "governor",
      "state": "OH",
-     "p_dem": 0.839,
+     "p_dem": 0.835,
      "margin_mean": 4.3,
      "margin_p10_p50_p90": [
       -1.3,
-      4.4,
-      9.9
+      4.3,
+      9.8
      ],
      "basis": "polls+rating",
-     "mu": 4.35,
+     "mu": 4.26,
      "s_race": 3.2
     },
     {
@@ -3601,7 +3601,7 @@
     },
     "seats_up": 35,
     "p_dem_control_51": 0.733,
-    "p_dem_50_tie_vp_r": 0.103,
+    "p_dem_50_tie_vp_r": 0.102,
     "expected_dem_caucus": 51.95,
     "dem_caucus_p10_p50_p90": [
      49,
@@ -3614,20 +3614,20 @@
      "42": 0.0002,
      "43": 0.0008,
      "44": 0.0028,
-     "45": 0.0069,
-     "46": 0.0145,
-     "47": 0.0261,
-     "48": 0.0463,
-     "49": 0.0666,
-     "50": 0.1027,
-     "51": 0.1342,
-     "52": 0.1519,
-     "53": 0.161,
-     "54": 0.1349,
-     "55": 0.088,
-     "56": 0.0424,
-     "57": 0.0155,
-     "58": 0.0036,
+     "45": 0.007,
+     "46": 0.0146,
+     "47": 0.0263,
+     "48": 0.0457,
+     "49": 0.0672,
+     "50": 0.1017,
+     "51": 0.1351,
+     "52": 0.1512,
+     "53": 0.1603,
+     "54": 0.1355,
+     "55": 0.0885,
+     "56": 0.0422,
+     "57": 0.0154,
+     "58": 0.0039,
      "59": 0.0011,
      "60": 0.0002
     },
@@ -3638,16 +3638,16 @@
       "share": 0.121
      },
      {
+      "race": "us-senate-ME",
+      "share": 0.108
+     },
+     {
       "race": "us-senate-IA",
       "share": 0.106
      },
      {
-      "race": "us-senate-ME",
-      "share": 0.105
-     },
-     {
       "race": "us-senate-KS",
-      "share": 0.103
+      "share": 0.102
      },
      {
       "race": "us-senate-MN",
@@ -3657,7 +3657,7 @@
    },
    "governors": {
     "races": 36,
-    "expected_dem_wins": 21.24,
+    "expected_dem_wins": 21.25,
     "dem_wins_p10_p50_p90": [
      17,
      21,
@@ -3796,15 +3796,15 @@
      "race": "us-senate-IA",
      "office": "senate",
      "state": "IA",
-     "p_dem": 0.734,
-     "margin_mean": 2.7,
+     "p_dem": 0.74,
+     "margin_mean": 2.8,
      "margin_p10_p50_p90": [
       -2.8,
       2.8,
-      8.2
+      8.3
      ],
      "basis": "polls+rating",
-     "mu": -0.34,
+     "mu": -0.25,
      "s_race": 3.2
     },
     {
@@ -3856,15 +3856,15 @@
      "race": "us-senate-ME",
      "office": "senate",
      "state": "ME",
-     "p_dem": 0.94,
-     "margin_mean": 6.8,
+     "p_dem": 0.937,
+     "margin_mean": 6.7,
      "margin_p10_p50_p90": [
-      1.2,
+      1.1,
       6.7,
-      12.4
+      12.3
      ],
      "basis": "polls+rating",
-     "mu": 3.76,
+     "mu": 3.68,
      "s_race": 3.2
     },
     {
@@ -4415,11 +4415,11 @@
      "margin_mean": 13.8,
      "margin_p10_p50_p90": [
       8.2,
-      13.7,
+      13.8,
       19.4
      ],
      "basis": "polls+rating",
-     "mu": 10.83,
+     "mu": 10.84,
      "s_race": 3.2
     },
     {
@@ -4486,16 +4486,16 @@
      "race": "gov-NE",
      "office": "governor",
      "state": "NE",
-     "p_dem": 0.401,
-     "margin_mean": -1.3,
+     "p_dem": 0.411,
+     "margin_mean": -1.2,
      "margin_p10_p50_p90": [
-      -8.0,
+      -8.6,
       -1.2,
-      5.3
+      6.0
      ],
      "basis": "polls+rating",
-     "mu": -4.27,
-     "s_race": 4.27
+     "mu": -4.24,
+     "s_race": 4.86
     },
     {
      "race": "gov-NV",
@@ -4546,30 +4546,30 @@
      "race": "gov-NY",
      "office": "governor",
      "state": "NY",
-     "p_dem": 0.999,
-     "margin_mean": 18.2,
+     "p_dem": 0.998,
+     "margin_mean": 18.5,
      "margin_p10_p50_p90": [
-      10.9,
-      18.2,
-      25.3
+      10.1,
+      18.5,
+      26.8
      ],
      "basis": "polls+rating",
-     "mu": 15.18,
-     "s_race": 4.86
+     "mu": 15.55,
+     "s_race": 5.85
     },
     {
      "race": "gov-OH",
      "office": "governor",
      "state": "OH",
-     "p_dem": 0.957,
+     "p_dem": 0.955,
      "margin_mean": 7.3,
      "margin_p10_p50_p90": [
       1.7,
-      7.4,
-      12.9
+      7.3,
+      12.8
      ],
      "basis": "polls+rating",
-     "mu": 4.35,
+     "mu": 4.26,
      "s_race": 3.2
     },
     {
@@ -4950,18 +4950,18 @@
     ],
     "distribution": {
      "45": 0.0009,
-     "46": 0.001,
-     "47": 0.0031,
-     "48": 0.006,
-     "49": 0.014,
-     "50": 0.0269,
-     "51": 0.0604,
+     "46": 0.0011,
+     "47": 0.0032,
+     "48": 0.0058,
+     "49": 0.0143,
+     "50": 0.0266,
+     "51": 0.0602,
      "52": 0.1013,
-     "53": 0.1506,
-     "54": 0.1864,
-     "55": 0.1905,
-     "56": 0.1308,
-     "57": 0.0751,
+     "53": 0.1495,
+     "54": 0.1862,
+     "55": 0.1918,
+     "56": 0.1309,
+     "57": 0.0752,
      "58": 0.035,
      "59": 0.0113,
      "60": 0.0044,
@@ -4976,16 +4976,16 @@
       "share": 0.121
      },
      {
+      "race": "us-senate-ME",
+      "share": 0.108
+     },
+     {
       "race": "us-senate-IA",
       "share": 0.106
      },
      {
-      "race": "us-senate-ME",
-      "share": 0.105
-     },
-     {
       "race": "us-senate-KS",
-      "share": 0.103
+      "share": 0.102
      },
      {
       "race": "us-senate-MN",
@@ -4995,7 +4995,7 @@
    },
    "governors": {
     "races": 36,
-    "expected_dem_wins": 24.02,
+    "expected_dem_wins": 24.03,
     "dem_wins_p10_p50_p90": [
      20,
      24,
@@ -5134,15 +5134,15 @@
      "race": "us-senate-IA",
      "office": "senate",
      "state": "IA",
-     "p_dem": 0.226,
-     "margin_mean": -3.3,
+     "p_dem": 0.233,
+     "margin_mean": -3.2,
      "margin_p10_p50_p90": [
       -8.8,
       -3.2,
-      2.2
+      2.3
      ],
      "basis": "polls+rating",
-     "mu": -0.34,
+     "mu": -0.25,
      "s_race": 3.2
     },
     {
@@ -5194,15 +5194,15 @@
      "race": "us-senate-ME",
      "office": "senate",
      "state": "ME",
-     "p_dem": 0.569,
-     "margin_mean": 0.8,
+     "p_dem": 0.564,
+     "margin_mean": 0.7,
      "margin_p10_p50_p90": [
-      -4.8,
+      -4.9,
       0.7,
-      6.4
+      6.3
      ],
      "basis": "polls+rating",
-     "mu": 3.76,
+     "mu": 3.68,
      "s_race": 3.2
     },
     {
@@ -5753,11 +5753,11 @@
      "margin_mean": 7.8,
      "margin_p10_p50_p90": [
       2.2,
-      7.7,
+      7.8,
       13.4
      ],
      "basis": "polls+rating",
-     "mu": 10.83,
+     "mu": 10.84,
      "s_race": 3.2
     },
     {
@@ -5824,16 +5824,16 @@
      "race": "gov-NE",
      "office": "governor",
      "state": "NE",
-     "p_dem": 0.078,
-     "margin_mean": -7.3,
+     "p_dem": 0.1,
+     "margin_mean": -7.2,
      "margin_p10_p50_p90": [
-      -14.0,
+      -14.6,
       -7.2,
-      -0.7
+      0.0
      ],
      "basis": "polls+rating",
-     "mu": -4.27,
-     "s_race": 4.27
+     "mu": -4.24,
+     "s_race": 4.86
     },
     {
      "race": "gov-NV",
@@ -5884,30 +5884,30 @@
      "race": "gov-NY",
      "office": "governor",
      "state": "NY",
-     "p_dem": 0.983,
-     "margin_mean": 12.2,
+     "p_dem": 0.971,
+     "margin_mean": 12.5,
      "margin_p10_p50_p90": [
-      4.9,
-      12.2,
-      19.3
+      4.1,
+      12.5,
+      20.8
      ],
      "basis": "polls+rating",
-     "mu": 15.18,
-     "s_race": 4.86
+     "mu": 15.55,
+     "s_race": 5.85
     },
     {
      "race": "gov-OH",
      "office": "governor",
      "state": "OH",
-     "p_dem": 0.621,
+     "p_dem": 0.612,
      "margin_mean": 1.3,
      "margin_p10_p50_p90": [
       -4.3,
-      1.4,
-      6.9
+      1.3,
+      6.8
      ],
      "basis": "polls+rating",
-     "mu": 4.35,
+     "mu": 4.26,
      "s_race": 3.2
     },
     {
@@ -6278,8 +6278,8 @@
      "i": 2
     },
     "seats_up": 35,
-    "p_dem_control_51": 0.356,
-    "p_dem_50_tie_vp_r": 0.135,
+    "p_dem_control_51": 0.357,
+    "p_dem_50_tie_vp_r": 0.134,
     "expected_dem_caucus": 49.36,
     "dem_caucus_p10_p50_p90": [
      46,
@@ -6291,20 +6291,20 @@
      "41": 0.0021,
      "42": 0.0048,
      "43": 0.0111,
-     "44": 0.0271,
-     "45": 0.0424,
+     "44": 0.0272,
+     "45": 0.0426,
      "46": 0.0728,
-     "47": 0.0949,
-     "48": 0.1258,
-     "49": 0.1266,
-     "50": 0.1351,
-     "51": 0.1209,
-     "52": 0.1006,
-     "53": 0.0686,
-     "54": 0.041,
-     "55": 0.0181,
-     "56": 0.0051,
-     "57": 0.0015,
+     "47": 0.0951,
+     "48": 0.1253,
+     "49": 0.1274,
+     "50": 0.1337,
+     "51": 0.1202,
+     "52": 0.1014,
+     "53": 0.0683,
+     "54": 0.0419,
+     "55": 0.0178,
+     "56": 0.0052,
+     "57": 0.0016,
      "58": 0.0005,
      "59": 0.0001
     },
@@ -6315,16 +6315,16 @@
       "share": 0.121
      },
      {
+      "race": "us-senate-ME",
+      "share": 0.108
+     },
+     {
       "race": "us-senate-IA",
       "share": 0.106
      },
      {
-      "race": "us-senate-ME",
-      "share": 0.105
-     },
-     {
       "race": "us-senate-KS",
-      "share": 0.103
+      "share": 0.102
      },
      {
       "race": "us-senate-MN",
@@ -6473,15 +6473,15 @@
      "race": "us-senate-IA",
      "office": "senate",
      "state": "IA",
-     "p_dem": 0.462,
-     "margin_mean": -0.4,
+     "p_dem": 0.471,
+     "margin_mean": -0.3,
      "margin_p10_p50_p90": [
-      -6.0,
-      -0.4,
-      5.0
+      -5.9,
+      -0.3,
+      5.1
      ],
      "basis": "polls+rating",
-     "mu": -0.34,
+     "mu": -0.25,
      "s_race": 3.2
     },
     {
@@ -6533,15 +6533,15 @@
      "race": "us-senate-ME",
      "office": "senate",
      "state": "ME",
-     "p_dem": 0.798,
-     "margin_mean": 3.6,
+     "p_dem": 0.793,
+     "margin_mean": 3.5,
      "margin_p10_p50_p90": [
       -2.0,
-      3.6,
-      9.2
+      3.5,
+      9.1
      ],
      "basis": "polls+rating",
-     "mu": 3.76,
+     "mu": 3.68,
      "s_race": 3.2
     },
     {
@@ -7096,7 +7096,7 @@
       16.2
      ],
      "basis": "polls+rating",
-     "mu": 10.83,
+     "mu": 10.84,
      "s_race": 3.2
     },
     {
@@ -7163,16 +7163,16 @@
      "race": "gov-NE",
      "office": "governor",
      "state": "NE",
-     "p_dem": 0.198,
+     "p_dem": 0.224,
      "margin_mean": -4.4,
      "margin_p10_p50_p90": [
-      -11.2,
+      -11.7,
       -4.4,
-      2.2
+      2.9
      ],
      "basis": "polls+rating",
-     "mu": -4.27,
-     "s_race": 4.27
+     "mu": -4.24,
+     "s_race": 4.86
     },
     {
      "race": "gov-NV",
@@ -7223,30 +7223,30 @@
      "race": "gov-NY",
      "office": "governor",
      "state": "NY",
-     "p_dem": 0.996,
-     "margin_mean": 15.0,
+     "p_dem": 0.99,
+     "margin_mean": 15.4,
      "margin_p10_p50_p90": [
-      7.7,
-      15.0,
-      22.2
+      6.9,
+      15.4,
+      23.7
      ],
      "basis": "polls+rating",
-     "mu": 15.18,
-     "s_race": 4.86
+     "mu": 15.55,
+     "s_race": 5.85
     },
     {
      "race": "gov-OH",
      "office": "governor",
      "state": "OH",
-     "p_dem": 0.831,
-     "margin_mean": 4.2,
+     "p_dem": 0.825,
+     "margin_mean": 4.1,
      "margin_p10_p50_p90": [
-      -1.4,
-      4.2,
-      9.8
+      -1.5,
+      4.1,
+      9.7
      ],
      "basis": "polls+rating",
-     "mu": 4.35,
+     "mu": 4.26,
      "s_race": 3.2
     },
     {
@@ -7632,18 +7632,18 @@
      "43": 0.0009,
      "44": 0.0032,
      "45": 0.0076,
-     "46": 0.016,
-     "47": 0.0291,
-     "48": 0.0477,
-     "49": 0.0731,
-     "50": 0.106,
-     "51": 0.1361,
-     "52": 0.1529,
-     "53": 0.1564,
-     "54": 0.1314,
-     "55": 0.0809,
-     "56": 0.0395,
-     "57": 0.0143,
+     "46": 0.0163,
+     "47": 0.029,
+     "48": 0.0481,
+     "49": 0.0722,
+     "50": 0.1058,
+     "51": 0.136,
+     "52": 0.1527,
+     "53": 0.1559,
+     "54": 0.1316,
+     "55": 0.0817,
+     "56": 0.0397,
+     "57": 0.0144,
      "58": 0.0032,
      "59": 0.0009,
      "60": 0.0002
@@ -7655,16 +7655,16 @@
       "share": 0.121
      },
      {
+      "race": "us-senate-ME",
+      "share": 0.108
+     },
+     {
       "race": "us-senate-IA",
       "share": 0.106
      },
      {
-      "race": "us-senate-ME",
-      "share": 0.105
-     },
-     {
       "race": "us-senate-KS",
-      "share": 0.103
+      "share": 0.102
      },
      {
       "race": "us-senate-MN",
@@ -7674,7 +7674,7 @@
    },
    "governors": {
     "races": 36,
-    "expected_dem_wins": 21.09,
+    "expected_dem_wins": 21.11,
     "dem_wins_p10_p50_p90": [
      17,
      21,
@@ -7813,15 +7813,15 @@
      "race": "us-senate-IA",
      "office": "senate",
      "state": "IA",
-     "p_dem": 0.355,
-     "margin_mean": -1.6,
+     "p_dem": 0.362,
+     "margin_mean": -1.5,
      "margin_p10_p50_p90": [
-      -7.2,
-      -1.6,
-      3.8
+      -7.1,
+      -1.5,
+      3.9
      ],
      "basis": "polls+rating",
-     "mu": -0.34,
+     "mu": -0.25,
      "s_race": 3.2
     },
     {
@@ -7873,15 +7873,15 @@
      "race": "us-senate-ME",
      "office": "senate",
      "state": "ME",
-     "p_dem": 0.712,
-     "margin_mean": 2.4,
+     "p_dem": 0.705,
+     "margin_mean": 2.3,
      "margin_p10_p50_p90": [
-      -3.1,
-      2.4,
+      -3.2,
+      2.3,
       8.0
      ],
      "basis": "polls+rating",
-     "mu": 3.76,
+     "mu": 3.68,
      "s_race": 3.2
     },
     {
@@ -8436,7 +8436,7 @@
       15.0
      ],
      "basis": "polls+rating",
-     "mu": 10.83,
+     "mu": 10.84,
      "s_race": 3.2
     },
     {
@@ -8503,16 +8503,16 @@
      "race": "gov-NE",
      "office": "governor",
      "state": "NE",
-     "p_dem": 0.141,
+     "p_dem": 0.166,
      "margin_mean": -5.6,
      "margin_p10_p50_p90": [
-      -12.3,
+      -12.9,
       -5.6,
-      1.0
+      1.7
      ],
      "basis": "polls+rating",
-     "mu": -4.27,
-     "s_race": 4.27
+     "mu": -4.24,
+     "s_race": 4.86
     },
     {
      "race": "gov-NV",
@@ -8563,30 +8563,30 @@
      "race": "gov-NY",
      "office": "governor",
      "state": "NY",
-     "p_dem": 0.992,
-     "margin_mean": 13.8,
+     "p_dem": 0.984,
+     "margin_mean": 14.2,
      "margin_p10_p50_p90": [
-      6.5,
-      13.8,
-      21.0
+      5.8,
+      14.2,
+      22.5
      ],
      "basis": "polls+rating",
-     "mu": 15.18,
-     "s_race": 4.86
+     "mu": 15.55,
+     "s_race": 5.85
     },
     {
      "race": "gov-OH",
      "office": "governor",
      "state": "OH",
-     "p_dem": 0.755,
-     "margin_mean": 3.0,
+     "p_dem": 0.748,
+     "margin_mean": 2.9,
      "margin_p10_p50_p90": [
-      -2.6,
-      3.0,
-      8.6
+      -2.7,
+      2.9,
+      8.5
      ],
      "basis": "polls+rating",
-     "mu": 4.35,
+     "mu": 4.26,
      "s_race": 3.2
     },
     {
@@ -8970,20 +8970,20 @@
      "41": 0.0007,
      "42": 0.001,
      "43": 0.0026,
-     "44": 0.0071,
-     "45": 0.0181,
-     "46": 0.0323,
-     "47": 0.0519,
-     "48": 0.08,
-     "49": 0.1053,
-     "50": 0.1326,
-     "51": 0.1422,
-     "52": 0.1385,
-     "53": 0.1232,
-     "54": 0.086,
-     "55": 0.0522,
-     "56": 0.0191,
-     "57": 0.0052,
+     "44": 0.0073,
+     "45": 0.0179,
+     "46": 0.0328,
+     "47": 0.0516,
+     "48": 0.0804,
+     "49": 0.1039,
+     "50": 0.1332,
+     "51": 0.1425,
+     "52": 0.1377,
+     "53": 0.1239,
+     "54": 0.0858,
+     "55": 0.0525,
+     "56": 0.0189,
+     "57": 0.0053,
      "58": 0.0015,
      "59": 0.0003
     },
@@ -8994,16 +8994,16 @@
       "share": 0.121
      },
      {
+      "race": "us-senate-ME",
+      "share": 0.108
+     },
+     {
       "race": "us-senate-IA",
       "share": 0.106
      },
      {
-      "race": "us-senate-ME",
-      "share": 0.105
-     },
-     {
       "race": "us-senate-KS",
-      "share": 0.103
+      "share": 0.102
      },
      {
       "race": "us-senate-MN",
@@ -9013,7 +9013,7 @@
    },
    "governors": {
     "races": 36,
-    "expected_dem_wins": 20.0,
+    "expected_dem_wins": 20.01,
     "dem_wins_p10_p50_p90": [
      16,
      20,
