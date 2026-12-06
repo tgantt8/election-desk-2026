@@ -75,7 +75,7 @@
     "note": "expected 2026 wins, polls-as-is preset"
    },
    "house": null,
-   "built_at": "2026-12-05T21:31:12Z"
+   "built_at": "2026-12-06T02:45:54Z"
   }
  },
  "senate_2026": [
@@ -582,7 +582,7 @@
    "sim_p_dem": 0.484,
    "sim_basis": "polls+rating",
    "poll_margin": -0.3,
-   "poll_n": 11
+   "poll_n": 10
   },
   {
    "id": "us-senate-KS",
@@ -3270,10 +3270,9 @@
     "date": "2026-10-27",
     "url": "https://www.cookpolitical.com/ratings/governor-race-ratings"
    },
-   "sim_p_dem": 0.991,
-   "sim_basis": "polls+rating",
-   "poll_margin": 16.1,
-   "poll_n": 2
+   "sim_p_dem": 0.987,
+   "sim_basis": "rating",
+   "poll_margin": null
   },
   {
    "id": "gov-OH",
@@ -3324,10 +3323,10 @@
     "date": "2026-10-27",
     "url": "https://www.cookpolitical.com/ratings/governor-race-ratings"
    },
-   "sim_p_dem": 0.835,
+   "sim_p_dem": 0.838,
    "sim_basis": "polls+rating",
-   "poll_margin": 4.3,
-   "poll_n": 12
+   "poll_margin": 4.4,
+   "poll_n": 11
   },
   {
    "id": "gov-OK",
@@ -4826,7 +4825,7 @@
    "note": "expected 2026 wins, polls-as-is preset"
   },
   "house": null,
-  "built_at": "2026-12-05T21:31:12Z"
+  "built_at": "2026-12-06T02:45:54Z"
  },
  "mi_legislature": {
   "_layer": "contests",

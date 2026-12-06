@@ -1,6 +1,6 @@
 {
  "_layer": "scenarios",
- "built_at": "2026-12-05T21:31:12Z",
+ "built_at": "2026-12-06T02:45:54Z",
  "disclaimer": "Scenarios layer: model estimates built from the polls and ratings layers. Not a call, not a result, never written to results or calls.",
  "n_sims": 10000,
  "seed": 20261103,
@@ -247,7 +247,7 @@
    "s_race": 3.2,
    "basis": "polls+rating",
    "poll_margin": -0.3,
-   "n_polls": 11,
+   "n_polls": 10,
    "rating_label": "Toss-up",
    "rating_rater": "Cook Political Report",
    "rating_date": "2026-10-20",
@@ -1643,11 +1643,11 @@
    "state": "NY",
    "region": "Northeast",
    "holder_party": "D",
-   "mu": 15.55,
-   "s_race": 5.85,
-   "basis": "polls+rating",
-   "poll_margin": 16.1,
-   "n_polls": 2,
+   "mu": 15.0,
+   "s_race": 6.0,
+   "basis": "rating",
+   "poll_margin": null,
+   "n_polls": 1,
    "rating_label": "Solid D",
    "rating_rater": "Cook Political Report",
    "rating_date": "2026-10-27",
@@ -1671,11 +1671,11 @@
    "state": "OH",
    "region": "Midwest",
    "holder_party": "R",
-   "mu": 4.26,
+   "mu": 4.34,
    "s_race": 3.2,
    "basis": "polls+rating",
-   "poll_margin": 4.3,
-   "n_polls": 12,
+   "poll_margin": 4.4,
+   "n_polls": 11,
    "rating_label": "Lean D",
    "rating_rater": "Cook Political Report",
    "rating_date": "2026-10-27",
@@ -2322,7 +2322,7 @@
   }
  ],
  "excluded": [],
- "inputs_hash": "188c5b82af61",
+ "inputs_hash": "b563f191a12e",
  "house_baselines": {
   "districts_with_2024_on_2026_lines_baseline": 0,
   "districts_with_public_rating": 13,
@@ -3206,30 +3206,30 @@
      "race": "gov-NY",
      "office": "governor",
      "state": "NY",
-     "p_dem": 0.991,
-     "margin_mean": 15.5,
+     "p_dem": 0.987,
+     "margin_mean": 15.0,
      "margin_p10_p50_p90": [
-      7.1,
-      15.5,
-      23.8
+      6.4,
+      15.0,
+      23.5
      ],
-     "basis": "polls+rating",
-     "mu": 15.55,
-     "s_race": 5.85
+     "basis": "rating",
+     "mu": 15.0,
+     "s_race": 6.0
     },
     {
      "race": "gov-OH",
      "office": "governor",
      "state": "OH",
-     "p_dem": 0.835,
+     "p_dem": 0.838,
      "margin_mean": 4.3,
      "margin_p10_p50_p90": [
       -1.3,
       4.3,
-      9.8
+      9.9
      ],
      "basis": "polls+rating",
-     "mu": 4.26,
+     "mu": 4.34,
      "s_race": 3.2
     },
     {
@@ -4546,30 +4546,30 @@
      "race": "gov-NY",
      "office": "governor",
      "state": "NY",
-     "p_dem": 0.998,
-     "margin_mean": 18.5,
+     "p_dem": 0.996,
+     "margin_mean": 18.0,
      "margin_p10_p50_p90": [
-      10.1,
-      18.5,
-      26.8
+      9.4,
+      18.0,
+      26.5
      ],
-     "basis": "polls+rating",
-     "mu": 15.55,
-     "s_race": 5.85
+     "basis": "rating",
+     "mu": 15.0,
+     "s_race": 6.0
     },
     {
      "race": "gov-OH",
      "office": "governor",
      "state": "OH",
-     "p_dem": 0.955,
+     "p_dem": 0.957,
      "margin_mean": 7.3,
      "margin_p10_p50_p90": [
       1.7,
       7.3,
-      12.8
+      12.9
      ],
      "basis": "polls+rating",
-     "mu": 4.26,
+     "mu": 4.34,
      "s_race": 3.2
     },
     {
@@ -5884,30 +5884,30 @@
      "race": "gov-NY",
      "office": "governor",
      "state": "NY",
-     "p_dem": 0.971,
-     "margin_mean": 12.5,
+     "p_dem": 0.963,
+     "margin_mean": 12.0,
      "margin_p10_p50_p90": [
-      4.1,
-      12.5,
-      20.8
+      3.4,
+      12.0,
+      20.5
      ],
-     "basis": "polls+rating",
-     "mu": 15.55,
-     "s_race": 5.85
+     "basis": "rating",
+     "mu": 15.0,
+     "s_race": 6.0
     },
     {
      "race": "gov-OH",
      "office": "governor",
      "state": "OH",
-     "p_dem": 0.612,
+     "p_dem": 0.619,
      "margin_mean": 1.3,
      "margin_p10_p50_p90": [
       -4.3,
       1.3,
-      6.8
+      6.9
      ],
      "basis": "polls+rating",
-     "mu": 4.26,
+     "mu": 4.34,
      "s_race": 3.2
     },
     {
@@ -7223,30 +7223,30 @@
      "race": "gov-NY",
      "office": "governor",
      "state": "NY",
-     "p_dem": 0.99,
-     "margin_mean": 15.4,
+     "p_dem": 0.986,
+     "margin_mean": 14.8,
      "margin_p10_p50_p90": [
-      6.9,
-      15.4,
-      23.7
+      6.2,
+      14.8,
+      23.3
      ],
-     "basis": "polls+rating",
-     "mu": 15.55,
-     "s_race": 5.85
+     "basis": "rating",
+     "mu": 15.0,
+     "s_race": 6.0
     },
     {
      "race": "gov-OH",
      "office": "governor",
      "state": "OH",
-     "p_dem": 0.825,
-     "margin_mean": 4.1,
+     "p_dem": 0.83,
+     "margin_mean": 4.2,
      "margin_p10_p50_p90": [
-      -1.5,
-      4.1,
+      -1.4,
+      4.2,
       9.7
      ],
      "basis": "polls+rating",
-     "mu": 4.26,
+     "mu": 4.34,
      "s_race": 3.2
     },
     {
@@ -8563,30 +8563,30 @@
      "race": "gov-NY",
      "office": "governor",
      "state": "NY",
-     "p_dem": 0.984,
-     "margin_mean": 14.2,
+     "p_dem": 0.978,
+     "margin_mean": 13.6,
      "margin_p10_p50_p90": [
-      5.8,
-      14.2,
-      22.5
+      5.0,
+      13.7,
+      22.1
      ],
-     "basis": "polls+rating",
-     "mu": 15.55,
-     "s_race": 5.85
+     "basis": "rating",
+     "mu": 15.0,
+     "s_race": 6.0
     },
     {
      "race": "gov-OH",
      "office": "governor",
      "state": "OH",
-     "p_dem": 0.748,
-     "margin_mean": 2.9,
+     "p_dem": 0.755,
+     "margin_mean": 3.0,
      "margin_p10_p50_p90": [
-      -2.7,
-      2.9,
-      8.5
+      -2.6,
+      3.0,
+      8.6
      ],
      "basis": "polls+rating",
-     "mu": 4.26,
+     "mu": 4.34,
      "s_race": 3.2
     },
     {
