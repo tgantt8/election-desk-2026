@@ -1881,2113 +1881,178 @@
    "tier": null
   },
   {
-   "id": "us-house-AK-AL",
-   "title": "AK · Alaska · U.S. House District 1",
+   "id": "us-house-KY-01",
+   "title": "KY · Kentucky · U.S. House District 1",
    "candidates": [
     {
-     "name": "Nick Begich",
+     "name": "James Comer",
      "party": "R",
-     "votes": 140412
+     "votes": 154910
     },
     {
-     "name": "Bill Hill",
-     "party": "NP",
-     "votes": 133044
-    },
-    {
-     "name": "Eric Hafner",
+     "name": "John Williams",
      "party": "D",
-     "votes": 0
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 0
+     "votes": 74260
     }
    ],
-   "margin": -51.35,
+   "margin": -35.19,
    "reporting_pct": 100.0,
-   "precincts": "403 of 403 precincts",
+   "precincts": "502 of 502 precincts",
    "modes": null,
    "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-19 02:27 UTC)",
+   "status": "Projected (AP (via NPR), 2026-11-04 00:56 UTC)",
    "source": "results_ap_via_npr",
-   "as_of": "2026-12-04T01:23:53Z",
+   "as_of": "2026-12-08T22:45:53Z",
    "county_scope": null,
    "tier": null
   },
   {
-   "id": "us-house-CA-01",
-   "title": "CA · California · U.S. House District 1",
+   "id": "us-house-KY-02",
+   "title": "KY · Kentucky · U.S. House District 2",
    "candidates": [
     {
-     "name": "Mike McGuire",
-     "party": "D",
-     "votes": 171254
-    },
-    {
-     "name": "James Gallagher",
+     "name": "S. Guthrie",
      "party": "R",
-     "votes": 119107
-    }
-   ],
-   "margin": 17.96,
-   "reporting_pct": 98.98477157360406,
-   "precincts": "780 of 788 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 04:53 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:58:47Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-02",
-   "title": "CA · California · U.S. House District 2",
-   "candidates": [
-    {
-     "name": "Jared Huffman",
-     "party": "D",
-     "votes": 215642
+     "votes": 145139
     },
     {
-     "name": "Robin Littau",
-     "party": "R",
-     "votes": 108117
-    }
-   ],
-   "margin": 33.21,
-   "reporting_pct": 98.99159663865547,
-   "precincts": "589 of 595 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 04:47 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:28:28Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-03",
-   "title": "CA · California · U.S. House District 3",
-   "candidates": [
-    {
-     "name": "Ami Bera",
+     "name": "Megan Wingfield",
      "party": "D",
-     "votes": 181785
-    },
-    {
-     "name": "Robb Tucker",
-     "party": "R",
-     "votes": 127313
-    }
-   ],
-   "margin": 17.62,
-   "reporting_pct": 98.87005649717514,
-   "precincts": "525 of 531 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 05:36 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:04:40Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-04",
-   "title": "CA · California · U.S. House District 4",
-   "candidates": [
-    {
-     "name": "Eric Jones",
-     "party": "D",
-     "votes": 136448
-    },
-    {
-     "name": "Mike Thompson",
-     "party": "D",
-     "votes": 123386
-    }
-   ],
-   "margin": null,
-   "reporting_pct": 99.0,
-   "precincts": "495 of 500 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-14 01:25 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:31:24Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-05",
-   "title": "CA · California · U.S. House District 5",
-   "candidates": [
-    {
-     "name": "Tom McClintock",
-     "party": "R",
-     "votes": 165205
-    },
-    {
-     "name": "Michael Masuda",
-     "party": "D",
-     "votes": 132046
-    }
-   ],
-   "margin": -11.16,
-   "reporting_pct": 98.99749373433583,
-   "precincts": "395 of 399 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 07:33 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:43:59Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-06",
-   "title": "CA · California · U.S. House District 6",
-   "candidates": [
-    {
-     "name": "Richard Pan",
-     "party": "D",
-     "votes": 164078
-    },
-    {
-     "name": "Kevin Kiley",
-     "party": "NPP",
-     "votes": 114581
-    }
-   ],
-   "margin": null,
-   "reporting_pct": 98.70550161812298,
-   "precincts": "305 of 309 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 07:00 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:14:19Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-07",
-   "title": "CA · California · U.S. House District 7",
-   "candidates": [
-    {
-     "name": "Doris Matsui",
-     "party": "D",
-     "votes": 133564
-    },
-    {
-     "name": "Mai Vang",
-     "party": "D",
-     "votes": 122591
-    }
-   ],
-   "margin": null,
-   "reporting_pct": 98.79227053140097,
-   "precincts": "409 of 414 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-11 00:46 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:06:38Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-08",
-   "title": "CA · California · U.S. House District 8",
-   "candidates": [
-    {
-     "name": "John Garamendi",
-     "party": "D",
-     "votes": 192695
-    },
-    {
-     "name": "Rudy Recile",
-     "party": "R",
-     "votes": 68960
-    }
-   ],
-   "margin": 47.29,
-   "reporting_pct": 98.98989898989899,
-   "precincts": "392 of 396 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 04:42 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:30:05Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-09",
-   "title": "CA · California · U.S. House District 9",
-   "candidates": [
-    {
-     "name": "Josh Harder",
-     "party": "D",
-     "votes": 145403
-    },
-    {
-     "name": "John McBride",
-     "party": "R",
-     "votes": 70686
-    }
-   ],
-   "margin": 34.58,
-   "reporting_pct": 98.75776397515529,
-   "precincts": "318 of 322 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 04:41 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:06:39Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-10",
-   "title": "CA · California · U.S. House District 10",
-   "candidates": [
-    {
-     "name": "Mark DeSaulnier",
-     "party": "D",
-     "votes": 219937
-    },
-    {
-     "name": "Jeff Frese",
-     "party": "R",
-     "votes": 95073
-    }
-   ],
-   "margin": 39.64,
-   "reporting_pct": 98.9010989010989,
-   "precincts": "720 of 728 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 04:42 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T14:53:28Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-11",
-   "title": "CA · California · U.S. House District 11",
-   "candidates": [
-    {
-     "name": "Scott Wiener",
-     "party": "D",
-     "votes": 161057
-    },
-    {
-     "name": "Connie Chan",
-     "party": "D",
-     "votes": 141136
-    }
-   ],
-   "margin": null,
-   "reporting_pct": 98.8962472406181,
-   "precincts": "448 of 453 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-06 16:25 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:29:07Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-12",
-   "title": "CA · California · U.S. House District 12",
-   "candidates": [
-    {
-     "name": "Lateefah Simon",
-     "party": "D",
-     "votes": 207333
-    },
-    {
-     "name": "Jamie Joyce",
-     "party": "D",
-     "votes": 50519
-    }
-   ],
-   "margin": null,
-   "reporting_pct": 98.94736842105263,
-   "precincts": "188 of 190 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 05:31 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T14:51:40Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-13",
-   "title": "CA · California · U.S. House District 13",
-   "candidates": [
-    {
-     "name": "Adam Gray",
-     "party": "D",
-     "votes": 110254
-    },
-    {
-     "name": "Kevin Lincoln",
-     "party": "R",
-     "votes": 65137
-    }
-   ],
-   "margin": 25.72,
-   "reporting_pct": 98.97330595482546,
-   "precincts": "964 of 974 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 18:03 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:11:04Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-14",
-   "title": "CA · California · U.S. House District 14",
-   "candidates": [
-    {
-     "name": "Aisha Wahab",
-     "party": "D",
-     "votes": 122451
-    },
-    {
-     "name": "Melissa Hernandez",
-     "party": "D",
-     "votes": 90268
-    }
-   ],
-   "margin": null,
-   "reporting_pct": 98.86039886039886,
-   "precincts": "347 of 351 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-07 01:46 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T14:51:40Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-15",
-   "title": "CA · California · U.S. House District 15",
-   "candidates": [
-    {
-     "name": "Kevin Mullin",
-     "party": "D",
-     "votes": 197189
-    },
-    {
-     "name": "Charles Hoelter",
-     "party": "R",
-     "votes": 49435
-    }
-   ],
-   "margin": 59.91,
-   "reporting_pct": 98.99665551839465,
-   "precincts": "296 of 299 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 04:43 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:29:36Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-16",
-   "title": "CA · California · U.S. House District 16",
-   "candidates": [
-    {
-     "name": "Sam Liccardo",
-     "party": "D",
-     "votes": 219865
-    },
-    {
-     "name": "Peter Soulé",
-     "party": "R",
-     "votes": 62052
-    }
-   ],
-   "margin": 55.98,
-   "reporting_pct": 98.81305637982196,
-   "precincts": "333 of 337 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 05:36 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:29:56Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-17",
-   "title": "CA · California · U.S. House District 17",
-   "candidates": [
-    {
-     "name": "Ro Khanna",
-     "party": "D",
-     "votes": 154671
-    },
-    {
-     "name": "Ritesh Tandon",
-     "party": "R",
-     "votes": 57881
-    }
-   ],
-   "margin": 45.54,
-   "reporting_pct": 98.7551867219917,
-   "precincts": "238 of 241 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 05:33 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:29:54Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-18",
-   "title": "CA · California · U.S. House District 18",
-   "candidates": [
-    {
-     "name": "Zoe Lofgren",
-     "party": "D",
-     "votes": 146385
-    },
-    {
-     "name": "Shane Lewis",
-     "party": "R",
-     "votes": 53856
-    }
-   ],
-   "margin": 46.21,
-   "reporting_pct": 98.93617021276596,
-   "precincts": "372 of 376 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 04:57 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:29:41Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-19",
-   "title": "CA · California · U.S. House District 19",
-   "candidates": [
-    {
-     "name": "Jimmy Panetta",
-     "party": "D",
-     "votes": 225646
-    },
-    {
-     "name": "Peter Verbica",
-     "party": "R",
-     "votes": 87508
-    }
-   ],
-   "margin": 44.11,
-   "reporting_pct": 98.83177570093459,
-   "precincts": "423 of 428 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 04:48 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:29:41Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-20",
-   "title": "CA · California · U.S. House District 20",
-   "candidates": [
-    {
-     "name": "Vince Fong",
-     "party": "R",
-     "votes": 154547
-    },
-    {
-     "name": "Sandra Van Scotter",
-     "party": "D",
-     "votes": 98765
-    }
-   ],
-   "margin": -22.02,
-   "reporting_pct": 98.95287958115183,
-   "precincts": "756 of 764 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 04:36 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:27:30Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-21",
-   "title": "CA · California · U.S. House District 21",
-   "candidates": [
-    {
-     "name": "Jim Costa",
-     "party": "D",
-     "votes": 111199
-    },
-    {
-     "name": "Kyle Kirkland",
-     "party": "R",
-     "votes": 59547
-    }
-   ],
-   "margin": 30.25,
-   "reporting_pct": 98.76160990712074,
-   "precincts": "319 of 323 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 04:31 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:13:02Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-22",
-   "title": "CA · California · U.S. House District 22",
-   "candidates": [
-    {
-     "name": "Randy Villegas",
-     "party": "D",
-     "votes": 103976
-    },
-    {
-     "name": "David Valadao",
-     "party": "R",
-     "votes": 48471
-    }
-   ],
-   "margin": 36.41,
-   "reporting_pct": 98.95652173913044,
-   "precincts": "569 of 575 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 18:17 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:27:32Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-23",
-   "title": "CA · California · U.S. House District 23",
-   "candidates": [
-    {
-     "name": "Jay Obernolte",
-     "party": "R",
-     "votes": 110243
-    },
-    {
-     "name": "Tessa Hodge",
-     "party": "D",
-     "votes": 107332
-    }
-   ],
-   "margin": -1.34,
-   "reporting_pct": 98.94259818731118,
-   "precincts": "1310 of 1324 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-17 01:29 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:05:11Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-24",
-   "title": "CA · California · U.S. House District 24",
-   "candidates": [
-    {
-     "name": "Salud Carbajal",
-     "party": "D",
-     "votes": 199086
-    },
-    {
-     "name": "Bob Smith",
-     "party": "R",
-     "votes": 100038
-    }
-   ],
-   "margin": 33.11,
-   "reporting_pct": 98.88357256778309,
-   "precincts": "620 of 627 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 05:02 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:21:16Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-25",
-   "title": "CA · California · U.S. House District 25",
-   "candidates": [
-    {
-     "name": "Raul Ruiz",
-     "party": "D",
-     "votes": 147841
-    },
-    {
-     "name": "Joe Males",
-     "party": "R",
-     "votes": 75646
-    }
-   ],
-   "margin": 32.3,
-   "reporting_pct": 98.9329268292683,
-   "precincts": "649 of 656 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 06:12 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:27:57Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-26",
-   "title": "CA · California · U.S. House District 26",
-   "candidates": [
-    {
-     "name": "Jacqui Irwin",
-     "party": "D",
-     "votes": 178908
-    },
-    {
-     "name": "Sam Gallucci",
-     "party": "R",
-     "votes": 102880
-    }
-   ],
-   "margin": 26.98,
-   "reporting_pct": 98.98804047838087,
-   "precincts": "1076 of 1087 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 05:04 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:13:59Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-27",
-   "title": "CA · California · U.S. House District 27",
-   "candidates": [
-    {
-     "name": "George Whitesides",
-     "party": "D",
-     "votes": 149275
-    },
-    {
-     "name": "Jason Gibbs",
-     "party": "R",
-     "votes": 83173
-    }
-   ],
-   "margin": 28.44,
-   "reporting_pct": 98.94179894179894,
-   "precincts": "374 of 378 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 06:01 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T14:57:32Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-28",
-   "title": "CA · California · U.S. House District 28",
-   "candidates": [
-    {
-     "name": "Judy Chu",
-     "party": "D",
-     "votes": 181814
-    },
-    {
-     "name": "April Verlato",
-     "party": "R",
-     "votes": 79434
-    }
-   ],
-   "margin": 39.19,
-   "reporting_pct": 98.9769820971867,
-   "precincts": "387 of 391 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 04:52 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:05:10Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-29",
-   "title": "CA · California · U.S. House District 29",
-   "candidates": [
-    {
-     "name": "Luz Rivas",
-     "party": "D",
-     "votes": 100276
-    },
-    {
-     "name": "Angélica Dueñas",
-     "party": "D",
-     "votes": 74848
-    }
-   ],
-   "margin": null,
-   "reporting_pct": 98.26086956521739,
-   "precincts": "113 of 115 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-05 17:03 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T14:57:30Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-30",
-   "title": "CA · California · U.S. House District 30",
-   "candidates": [
-    {
-     "name": "Laura Friedman",
-     "party": "D",
-     "votes": 201946
-    },
-    {
-     "name": "Scott Meyers",
-     "party": "R",
-     "votes": 58184
-    }
-   ],
-   "margin": 55.27,
-   "reporting_pct": 98.96373056994818,
-   "precincts": "191 of 193 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 04:44 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T14:57:31Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-31",
-   "title": "CA · California · U.S. House District 31",
-   "candidates": [
-    {
-     "name": "Gil Cisneros",
-     "party": "D",
-     "votes": 158697
-    },
-    {
-     "name": "Eric Ching",
-     "party": "R",
-     "votes": 80246
-    }
-   ],
-   "margin": 32.83,
-   "reporting_pct": 98.88888888888889,
-   "precincts": "356 of 360 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 04:50 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:05:10Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-32",
-   "title": "CA · California · U.S. House District 32",
-   "candidates": [
-    {
-     "name": "Brad Sherman",
-     "party": "D",
-     "votes": 185497
-    },
-    {
-     "name": "Larry Thompson",
-     "party": "R",
-     "votes": 90851
-    }
-   ],
-   "margin": 34.25,
-   "reporting_pct": 98.88059701492537,
-   "precincts": "265 of 268 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 04:48 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:13:58Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-33",
-   "title": "CA · California · U.S. House District 33",
-   "candidates": [
-    {
-     "name": "Pete Aguilar",
-     "party": "D",
-     "votes": 141703
-    },
-    {
-     "name": "Stephanie Vargas",
-     "party": "R",
-     "votes": 63464
-    }
-   ],
-   "margin": 38.13,
-   "reporting_pct": 98.98167006109979,
-   "precincts": "486 of 491 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 04:52 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:05:11Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-34",
-   "title": "CA · California · U.S. House District 34",
-   "candidates": [
-    {
-     "name": "Angela Gonzales-Torres",
-     "party": "D",
-     "votes": 108818
-    },
-    {
-     "name": "Jimmy Gomez",
-     "party": "D",
-     "votes": 66121
-    }
-   ],
-   "margin": null,
-   "reporting_pct": 98.27586206896552,
-   "precincts": "114 of 116 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 18:11 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T14:57:29Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-35",
-   "title": "CA · California · U.S. House District 35",
-   "candidates": [
-    {
-     "name": "Norma Torres",
-     "party": "D",
-     "votes": 142175
-    },
-    {
-     "name": "Mike Cargile",
-     "party": "R",
-     "votes": 70313
-    }
-   ],
-   "margin": 33.82,
-   "reporting_pct": 98.8970588235294,
-   "precincts": "269 of 272 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 05:09 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:05:10Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-36",
-   "title": "CA · California · U.S. House District 36",
-   "candidates": [
-    {
-     "name": "Ted Lieu",
-     "party": "D",
-     "votes": 224286
-    },
-    {
-     "name": "Houston Brignano",
-     "party": "R",
-     "votes": 82807
-    }
-   ],
-   "margin": 46.07,
-   "reporting_pct": 98.71794871794872,
-   "precincts": "154 of 156 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 04:40 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T14:57:31Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-37",
-   "title": "CA · California · U.S. House District 37",
-   "candidates": [
-    {
-     "name": "Sydney Kamlager-Dove",
-     "party": "D",
-     "votes": 111732
-    },
-    {
-     "name": "Samantha Mota",
-     "party": "D",
-     "votes": 72112
-    }
-   ],
-   "margin": null,
-   "reporting_pct": 98.57142857142857,
-   "precincts": "138 of 140 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 05:34 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T14:57:30Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-38",
-   "title": "CA · California · U.S. House District 38",
-   "candidates": [
-    {
-     "name": "Hilda Solis",
-     "party": "D",
-     "votes": 145577
-    },
-    {
-     "name": "Pedro Casas",
-     "party": "R",
-     "votes": 70233
-    }
-   ],
-   "margin": 34.91,
-   "reporting_pct": 98.79518072289157,
-   "precincts": "410 of 415 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 04:55 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:03:36Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-39",
-   "title": "CA · California · U.S. House District 39",
-   "candidates": [
-    {
-     "name": "Mark Takano",
-     "party": "D",
-     "votes": 138279
-    },
-    {
-     "name": "Steve Manos",
-     "party": "R",
-     "votes": 60690
-    }
-   ],
-   "margin": 39.0,
-   "reporting_pct": 98.57142857142857,
-   "precincts": "207 of 210 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 06:11 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:04:26Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-40",
-   "title": "CA · California · U.S. House District 40",
-   "candidates": [
-    {
-     "name": "Ken Calvert",
-     "party": "R",
-     "votes": 132519
-    },
-    {
-     "name": "Young Kim",
-     "party": "R",
-     "votes": 120100
-    }
-   ],
-   "margin": null,
-   "reporting_pct": 98.9247311827957,
-   "precincts": "552 of 558 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-10 02:31 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:04:26Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-41",
-   "title": "CA · California · U.S. House District 41",
-   "candidates": [
-    {
-     "name": "Linda Sánchez",
-     "party": "D",
-     "votes": 171380
-    },
-    {
-     "name": "Mitch Clemmons",
-     "party": "R",
-     "votes": 82171
-    }
-   ],
-   "margin": 35.18,
-   "reporting_pct": 98.932384341637,
-   "precincts": "278 of 281 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 05:39 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:03:36Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-42",
-   "title": "CA · California · U.S. House District 42",
-   "candidates": [
-    {
-     "name": "Robert Garcia",
-     "party": "D",
-     "votes": 175594
-    },
-    {
-     "name": "Brian Burley",
-     "party": "R",
-     "votes": 107784
-    }
-   ],
-   "margin": 23.93,
-   "reporting_pct": 98.75621890547264,
-   "precincts": "397 of 402 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 06:23 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:03:37Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-43",
-   "title": "CA · California · U.S. House District 43",
-   "candidates": [
-    {
-     "name": "Maxine Waters",
-     "party": "D",
-     "votes": 156332
-    },
-    {
-     "name": "Cristian Morales",
-     "party": "R",
-     "votes": 32080
-    }
-   ],
-   "margin": 65.95,
-   "reporting_pct": 98.96373056994818,
-   "precincts": "191 of 193 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 04:33 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T14:57:32Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-44",
-   "title": "CA · California · U.S. House District 44",
-   "candidates": [
-    {
-     "name": "Nanette Barragan",
-     "party": "D",
-     "votes": 149033
-    },
-    {
-     "name": "Genevieve Angel",
-     "party": "R",
-     "votes": 33216
-    }
-   ],
-   "margin": 63.55,
-   "reporting_pct": 98.88268156424581,
-   "precincts": "177 of 179 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 04:35 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T14:57:31Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-45",
-   "title": "CA · California · U.S. House District 45",
-   "candidates": [
-    {
-     "name": "Derek Tran",
-     "party": "D",
-     "votes": 152017
-    },
-    {
-     "name": "Chuong Vo",
-     "party": "R",
-     "votes": 97111
-    }
-   ],
-   "margin": 22.04,
-   "reporting_pct": 98.82075471698113,
-   "precincts": "419 of 424 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 06:57 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:03:37Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-46",
-   "title": "CA · California · U.S. House District 46",
-   "candidates": [
-    {
-     "name": "Lou Correa",
-     "party": "D",
-     "votes": 139833
-    },
-    {
-     "name": "David Pan",
-     "party": "R",
-     "votes": 55585
-    }
-   ],
-   "margin": 43.11,
-   "reporting_pct": 98.81796690307328,
-   "precincts": "418 of 423 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 04:49 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:03:37Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-47",
-   "title": "CA · California · U.S. House District 47",
-   "candidates": [
-    {
-     "name": "Dave Min",
-     "party": "D",
-     "votes": 167221
-    },
-    {
-     "name": "Jenny Rae Le Roux",
-     "party": "R",
-     "votes": 118186
-    }
-   ],
-   "margin": 17.18,
-   "reporting_pct": 98.93048128342247,
-   "precincts": "555 of 561 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-05 01:15 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:03:38Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-48",
-   "title": "CA · California · U.S. House District 48",
-   "candidates": [
-    {
-     "name": "Marni von Wilpert",
-     "party": "D",
-     "votes": 168837
-    },
-    {
-     "name": "Jim Desmond",
-     "party": "R",
-     "votes": 113040
-    }
-   ],
-   "margin": 19.79,
-   "reporting_pct": 98.98843930635839,
-   "precincts": "685 of 692 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-05 01:32 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:05:28Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-49",
-   "title": "CA · California · U.S. House District 49",
-   "candidates": [
-    {
-     "name": "Mike Levin",
-     "party": "D",
-     "votes": 193328
-    },
-    {
-     "name": "Armen Kurdian",
-     "party": "R",
-     "votes": 131103
-    }
-   ],
-   "margin": 19.18,
-   "reporting_pct": 98.99856938483548,
-   "precincts": "692 of 699 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 07:13 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:05:28Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-50",
-   "title": "CA · California · U.S. House District 50",
-   "candidates": [
-    {
-     "name": "Scott Peters",
-     "party": "D",
-     "votes": 198487
-    },
-    {
-     "name": "Steve Cohen",
-     "party": "R",
-     "votes": 112655
-    }
-   ],
-   "margin": 27.59,
-   "reporting_pct": 98.87798036465638,
-   "precincts": "705 of 713 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 06:12 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:05:29Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-51",
-   "title": "CA · California · U.S. House District 51",
-   "candidates": [
-    {
-     "name": "Sara Jacobs",
-     "party": "D",
-     "votes": 193383
-    },
-    {
-     "name": "Ricardo Cabrera",
-     "party": "R",
-     "votes": 98421
-    }
-   ],
-   "margin": 32.54,
-   "reporting_pct": 98.94419306184012,
-   "precincts": "656 of 663 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 06:07 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:05:28Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-CA-52",
-   "title": "CA · California · U.S. House District 52",
-   "candidates": [
-    {
-     "name": "Juan Vargas",
-     "party": "D",
-     "votes": 159362
-    },
-    {
-     "name": "Jeff Belle",
-     "party": "R",
-     "votes": 62400
-    }
-   ],
-   "margin": 43.72,
-   "reporting_pct": 98.96551724137932,
-   "precincts": "574 of 580 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 04:45 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T15:05:29Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-MA-03",
-   "title": "MA · Massachusetts · U.S. House District 3",
-   "candidates": [
-    {
-     "name": "Lori Trahan",
-     "party": "D",
-     "votes": 180235
-    },
-    {
-     "name": "Gary Grossi",
-     "party": "R",
-     "votes": 80639
+     "votes": 81112
     },
     {
      "name": "Other (AP aggregate)",
      "party": "O",
-     "votes": 7035
+     "votes": 4807
     }
    ],
-   "margin": 37.18,
+   "margin": -27.71,
    "reporting_pct": 100.0,
-   "precincts": "255 of 255 precincts",
+   "precincts": "427 of 427 precincts",
    "modes": null,
    "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 03:18 UTC)",
+   "status": "Projected (AP (via NPR), 2026-11-04 01:42 UTC)",
    "source": "results_ap_via_npr",
-   "as_of": "2026-12-04T01:24:19Z",
+   "as_of": "2026-12-08T22:45:53Z",
    "county_scope": null,
    "tier": null
   },
   {
-   "id": "us-house-MA-04",
-   "title": "MA · Massachusetts · U.S. House District 4",
+   "id": "us-house-KY-03",
+   "title": "KY · Kentucky · U.S. House District 3",
    "candidates": [
     {
-     "name": "Jake Auchincloss",
+     "name": "Morgan McGarvey",
      "party": "D",
-     "votes": 201643
+     "votes": 174781
     },
     {
-     "name": "Thomas Stalcup",
+     "name": "Maria Rodriguez",
      "party": "R",
-     "votes": 100330
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 1243
+     "votes": 73719
     }
    ],
-   "margin": 33.41,
+   "margin": 40.67,
    "reporting_pct": 100.0,
-   "precincts": "237 of 237 precincts",
+   "precincts": "618 of 618 precincts",
    "modes": null,
    "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 03:39 UTC)",
+   "status": "Projected (AP (via NPR), 2026-11-04 00:03 UTC)",
    "source": "results_ap_via_npr",
-   "as_of": "2026-12-04T01:24:14Z",
+   "as_of": "2026-12-08T22:46:47Z",
    "county_scope": null,
    "tier": null
   },
   {
-   "id": "us-house-MA-08",
-   "title": "MA · Massachusetts · U.S. House District 8",
+   "id": "us-house-KY-04",
+   "title": "KY · Kentucky · U.S. House District 4",
    "candidates": [
     {
-     "name": "Stephen Lynch",
-     "party": "D",
-     "votes": 204532
+     "name": "Ed Gallrein",
+     "party": "R",
+     "votes": 137624
     },
     {
-     "name": "Robert Burke",
-     "party": "R",
-     "votes": 77158
+     "name": "Melissa Strange",
+     "party": "D",
+     "votes": 103713
     },
     {
      "name": "Other (AP aggregate)",
      "party": "O",
-     "votes": 11764
+     "votes": 12741
     }
    ],
-   "margin": 43.41,
+   "margin": -13.35,
    "reporting_pct": 100.0,
-   "precincts": "272 of 272 precincts",
+   "precincts": "412 of 412 precincts",
    "modes": null,
    "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 03:45 UTC)",
+   "status": "Projected (AP (via NPR), 2026-11-04 01:43 UTC)",
    "source": "results_ap_via_npr",
-   "as_of": "2026-12-04T01:24:15Z",
+   "as_of": "2026-12-08T22:46:54Z",
    "county_scope": null,
    "tier": null
   },
   {
-   "id": "us-house-MD-01",
-   "title": "MD · Maryland · U.S. House District 1",
+   "id": "us-house-KY-05",
+   "title": "KY · Kentucky · U.S. House District 5",
    "candidates": [
     {
-     "name": "Andy Harris",
+     "name": "Hal Rogers",
      "party": "R",
-     "votes": 165256
+     "votes": 139808
     },
     {
-     "name": "Dan Schwartz",
+     "name": "Ned Pillersdorf",
      "party": "D",
-     "votes": 151285
+     "votes": 49805
     },
     {
      "name": "Other (AP aggregate)",
      "party": "O",
-     "votes": 542
+     "votes": 6878
     }
    ],
-   "margin": -4.41,
+   "margin": -45.81,
    "reporting_pct": 100.0,
-   "precincts": "309 of 309 precincts",
+   "precincts": "720 of 720 precincts",
    "modes": null,
    "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 04:42 UTC)",
+   "status": "Projected (AP (via NPR), 2026-11-04 00:00 UTC)",
    "source": "results_ap_via_npr",
-   "as_of": "2026-12-04T01:23:54Z",
+   "as_of": "2026-12-08T22:46:47Z",
    "county_scope": null,
    "tier": null
   },
   {
-   "id": "us-house-MD-02",
-   "title": "MD · Maryland · U.S. House District 2",
+   "id": "us-house-KY-06",
+   "title": "KY · Kentucky · U.S. House District 6",
    "candidates": [
     {
-     "name": "John Olszewski",
+     "name": "Zach Dembo",
      "party": "D",
-     "votes": 189855
+     "votes": 138777
     },
     {
-     "name": "Dave Wallace",
+     "name": "Ralph Alvarado",
      "party": "R",
-     "votes": 101464
+     "votes": 114030
     },
     {
      "name": "Other (AP aggregate)",
      "party": "O",
-     "votes": 601
+     "votes": 10755
     }
    ],
-   "margin": 30.28,
+   "margin": 9.39,
    "reporting_pct": 100.0,
-   "precincts": "241 of 241 precincts",
+   "precincts": "510 of 510 precincts",
    "modes": null,
    "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 03:53 UTC)",
+   "status": "Projected (AP (via NPR), 2026-11-04 03:16 UTC)",
    "source": "results_ap_via_npr",
-   "as_of": "2026-12-04T01:23:53Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-MD-03",
-   "title": "MD · Maryland · U.S. House District 3",
-   "candidates": [
-    {
-     "name": "Sarah Elfreth",
-     "party": "D",
-     "votes": 212087
-    },
-    {
-     "name": "Berney Flowers",
-     "party": "R",
-     "votes": 100088
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 892
-    }
-   ],
-   "margin": 35.77,
-   "reporting_pct": 100.0,
-   "precincts": "214 of 214 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 02:37 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-04T01:23:59Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-MD-04",
-   "title": "MD · Maryland · U.S. House District 4",
-   "candidates": [
-    {
-     "name": "Glenn Ivey",
-     "party": "D",
-     "votes": 186318
-    },
-    {
-     "name": "George McDermott",
-     "party": "R",
-     "votes": 12382
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 10056
-    }
-   ],
-   "margin": 83.32,
-   "reporting_pct": 100.0,
-   "precincts": "237 of 237 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 02:33 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-04T01:23:51Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-MD-05",
-   "title": "MD · Maryland · U.S. House District 5",
-   "candidates": [
-    {
-     "name": "Adrian Boafo",
-     "party": "D",
-     "votes": 229408
-    },
-    {
-     "name": "Chris Chaffee",
-     "party": "R",
-     "votes": 92643
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 2339
-    }
-   ],
-   "margin": 42.16,
-   "reporting_pct": 100.0,
-   "precincts": "227 of 227 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 02:32 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-04T01:23:57Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-MD-06",
-   "title": "MD · Maryland · U.S. House District 6",
-   "candidates": [
-    {
-     "name": "April McClain Delaney",
-     "party": "D",
-     "votes": 165031
-    },
-    {
-     "name": "Robin Ficker",
-     "party": "R",
-     "votes": 104682
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 8473
-    }
-   ],
-   "margin": 21.69,
-   "reporting_pct": 100.0,
-   "precincts": "214 of 214 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 04:23 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-04T01:23:54Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-MD-07",
-   "title": "MD · Maryland · U.S. House District 7",
-   "candidates": [
-    {
-     "name": "Kweisi Mfume",
-     "party": "D",
-     "votes": 186984
-    },
-    {
-     "name": "Scott Collier",
-     "party": "R",
-     "votes": 31818
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 862
-    }
-   ],
-   "margin": 70.64,
-   "reporting_pct": 100.0,
-   "precincts": "338 of 338 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 02:27 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-04T01:23:58Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-MD-08",
-   "title": "MD · Maryland · U.S. House District 8",
-   "candidates": [
-    {
-     "name": "Jamie Raskin",
-     "party": "D",
-     "votes": 245950
-    },
-    {
-     "name": "Cheryl Riley",
-     "party": "R",
-     "votes": 42947
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 5672
-    }
-   ],
-   "margin": 68.92,
-   "reporting_pct": 100.0,
-   "precincts": "199 of 199 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 02:15 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-04T01:23:54Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-MO-02",
-   "title": "MO · Missouri · U.S. House District 2",
-   "candidates": [
-    {
-     "name": "Fred Wellman",
-     "party": "D",
-     "votes": 169791
-    },
-    {
-     "name": "Ann Wagner",
-     "party": "R",
-     "votes": 153285
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 8796
-    }
-   ],
-   "margin": 4.97,
-   "reporting_pct": 100.0,
-   "precincts": "595 of 595 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 04:57 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-05T16:50:31Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-MO-03",
-   "title": "MO · Missouri · U.S. House District 3",
-   "candidates": [
-    {
-     "name": "Bob Onder",
-     "party": "R",
-     "votes": 149464
-    },
-    {
-     "name": "Bethany Mann",
-     "party": "D",
-     "votes": 125597
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 7737
-    }
-   ],
-   "margin": -8.44,
-   "reporting_pct": 100.0,
-   "precincts": "339 of 339 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 04:02 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-05T16:50:35Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-MO-04",
-   "title": "MO · Missouri · U.S. House District 4",
-   "candidates": [
-    {
-     "name": "Mark Alford",
-     "party": "R",
-     "votes": 154419
-    },
-    {
-     "name": "Jordan Herrera",
-     "party": "D",
-     "votes": 89413
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 7374
-    }
-   ],
-   "margin": -25.88,
-   "reporting_pct": 100.0,
-   "precincts": "351 of 351 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 02:40 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-05T16:50:36Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-MO-05",
-   "title": "MO · Missouri · U.S. House District 5",
-   "candidates": [
-    {
-     "name": "Emanuel Cleaver",
-     "party": "D",
-     "votes": 180491
-    },
-    {
-     "name": "Rick Brattin",
-     "party": "R",
-     "votes": 72799
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 6166
-    }
-   ],
-   "margin": 41.51,
-   "reporting_pct": 100.0,
-   "precincts": "201 of 201 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 02:54 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-05T16:50:30Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-MO-06",
-   "title": "MO · Missouri · U.S. House District 6",
-   "candidates": [
-    {
-     "name": "Chris Stigall",
-     "party": "R",
-     "votes": 151461
-    },
-    {
-     "name": "Josh Smead",
-     "party": "D",
-     "votes": 100731
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 6070
-    }
-   ],
-   "margin": -19.64,
-   "reporting_pct": 100.0,
-   "precincts": "438 of 438 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 02:48 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-05T16:50:39Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-MO-07",
-   "title": "MO · Missouri · U.S. House District 7",
-   "candidates": [
-    {
-     "name": "Eric Burlison",
-     "party": "R",
-     "votes": 158539
-    },
-    {
-     "name": "Missi Hesketh",
-     "party": "D",
-     "votes": 90307
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 6177
-    }
-   ],
-   "margin": -26.76,
-   "reporting_pct": 100.0,
-   "precincts": "287 of 287 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 03:40 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-05T16:50:41Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-MO-08",
-   "title": "MO · Missouri · U.S. House District 8",
-   "candidates": [
-    {
-     "name": "Jason Smith",
-     "party": "R",
-     "votes": 151798
-    },
-    {
-     "name": "Chris Reichard",
-     "party": "D",
-     "votes": 65599
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 6967
-    }
-   ],
-   "margin": -38.42,
-   "reporting_pct": 100.0,
-   "precincts": "385 of 385 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 02:36 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-05T16:50:31Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-MT-01",
-   "title": "MT · Montana · U.S. House District 1",
-   "candidates": [
-    {
-     "name": "Sam Forstag",
-     "party": "D",
-     "votes": 135132
-    },
-    {
-     "name": "Aaron Flint",
-     "party": "R",
-     "votes": 124854
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 7721
-    }
-   ],
-   "margin": 3.84,
-   "reporting_pct": 100.0,
-   "precincts": "346 of 346 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-05 17:02 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-04T01:24:10Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-MT-02",
-   "title": "MT · Montana · U.S. House District 2",
-   "candidates": [
-    {
-     "name": "Troy Downing",
-     "party": "R",
-     "votes": 128172
-    },
-    {
-     "name": "Brian Miller",
-     "party": "D",
-     "votes": 71179
-    },
-    {
-     "name": "Michael Eisenhauer",
-     "party": "I",
-     "votes": 17199
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 4046
-    }
-   ],
-   "margin": -25.84,
-   "reporting_pct": 100.0,
-   "precincts": "387 of 387 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 04:18 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-04T01:24:12Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-NV-02",
-   "title": "NV · Nevada · U.S. House District 2",
-   "candidates": [
-    {
-     "name": "Teresa Benitez-Thompson",
-     "party": "D",
-     "votes": 163773
-    },
-    {
-     "name": "David Flippo",
-     "party": "R",
-     "votes": 143336
-    },
-    {
-     "name": "Lynn Chapman",
-     "party": "IAP",
-     "votes": 17757
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 0
-    }
-   ],
-   "margin": 6.29,
-   "reporting_pct": 100.0,
-   "precincts": "686 of 686 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-05 02:29 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-04T01:23:55Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-NY-01",
-   "title": "NY · New York · U.S. House District 1",
-   "candidates": [
-    {
-     "name": "Nicholas LaLota",
-     "party": "R",
-     "votes": 152546
-    },
-    {
-     "name": "Christopher Gallant",
-     "party": "D",
-     "votes": 145869
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 170
-    }
-   ],
-   "margin": -2.24,
-   "reporting_pct": 96.96969696969697,
-   "precincts": "544 of 561 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-05 17:00 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T20:14:21Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-NY-02",
-   "title": "NY · New York · U.S. House District 2",
-   "candidates": [
-    {
-     "name": "Andrew Garbarino",
-     "party": "R",
-     "votes": 128287
-    },
-    {
-     "name": "Patrick Halpin",
-     "party": "D",
-     "votes": 120371
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 208
-    }
-   ],
-   "margin": -3.18,
-   "reporting_pct": 96.96394686907021,
-   "precincts": "511 of 527 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-05 17:00 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T20:14:21Z",
+   "as_of": "2026-12-08T22:46:46Z",
    "county_scope": null,
    "tier": null
   },
@@ -4018,38 +2083,7 @@
    "delta": null,
    "status": "Projected (AP (via NPR), 2026-11-04 19:04 UTC)",
    "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T22:16:42Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-NY-04",
-   "title": "NY · New York · U.S. House District 4",
-   "candidates": [
-    {
-     "name": "Laura Gillen",
-     "party": "D",
-     "votes": 163834
-    },
-    {
-     "name": "Jeanine Driscoll",
-     "party": "R",
-     "votes": 126049
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 1018
-    }
-   ],
-   "margin": 12.99,
-   "reporting_pct": 97.27427597955707,
-   "precincts": "571 of 587 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 19:04 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T20:14:21Z",
+   "as_of": "2026-12-07T22:17:12Z",
    "county_scope": null,
    "tier": null
   },
@@ -4080,7 +2114,7 @@
    "delta": null,
    "status": "Projected (AP (via NPR), 2026-11-04 02:05 UTC)",
    "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T22:16:42Z",
+   "as_of": "2026-12-07T22:17:10Z",
    "county_scope": null,
    "tier": null
   },
@@ -4111,7 +2145,7 @@
    "delta": null,
    "status": "Projected (AP (via NPR), 2026-11-04 02:22 UTC)",
    "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T22:16:43Z",
+   "as_of": "2026-12-07T22:17:15Z",
    "county_scope": null,
    "tier": null
   },
@@ -4142,7 +2176,7 @@
    "delta": null,
    "status": "Projected (AP (via NPR), 2026-11-04 02:08 UTC)",
    "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T22:16:43Z",
+   "as_of": "2026-12-07T22:17:10Z",
    "county_scope": null,
    "tier": null
   },
@@ -4173,7 +2207,7 @@
    "delta": null,
    "status": "Projected (AP (via NPR), 2026-11-04 02:07 UTC)",
    "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T22:02:09Z",
+   "as_of": "2026-12-07T22:02:33Z",
    "county_scope": null,
    "tier": null
   },
@@ -4204,7 +2238,7 @@
    "delta": null,
    "status": "Projected (AP (via NPR), 2026-11-04 02:05 UTC)",
    "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T22:02:12Z",
+   "as_of": "2026-12-07T22:02:39Z",
    "county_scope": null,
    "tier": null
   },
@@ -4235,7 +2269,7 @@
    "delta": null,
    "status": "Projected (AP (via NPR), 2026-11-04 02:05 UTC)",
    "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T22:02:10Z",
+   "as_of": "2026-12-07T22:02:28Z",
    "county_scope": null,
    "tier": null
   },
@@ -4266,7 +2300,7 @@
    "delta": null,
    "status": "Projected (AP (via NPR), 2026-11-04 02:26 UTC)",
    "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T22:02:10Z",
+   "as_of": "2026-12-07T22:02:36Z",
    "county_scope": null,
    "tier": null
   },
@@ -4297,7 +2331,7 @@
    "delta": null,
    "status": "Projected (AP (via NPR), 2026-11-04 02:04 UTC)",
    "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T21:56:51Z",
+   "as_of": "2026-12-07T21:57:11Z",
    "county_scope": null,
    "tier": null
   },
@@ -4328,7 +2362,7 @@
    "delta": null,
    "status": "Projected (AP (via NPR), 2026-11-04 02:07 UTC)",
    "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T21:56:51Z",
+   "as_of": "2026-12-07T21:57:15Z",
    "county_scope": null,
    "tier": null
   },
@@ -4359,7 +2393,7 @@
    "delta": null,
    "status": "Projected (AP (via NPR), 2026-11-04 02:06 UTC)",
    "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T22:16:43Z",
+   "as_of": "2026-12-07T22:17:12Z",
    "county_scope": null,
    "tier": null
   },
@@ -4395,7 +2429,7 @@
    "delta": null,
    "status": "Projected (AP (via NPR), 2026-11-04 02:08 UTC)",
    "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T21:54:14Z",
+   "as_of": "2026-12-07T21:54:36Z",
    "county_scope": null,
    "tier": null
   },
@@ -4426,1088 +2460,449 @@
    "delta": null,
    "status": "Projected (AP (via NPR), 2026-11-04 03:31 UTC)",
    "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T21:54:15Z",
+   "as_of": "2026-12-07T21:54:34Z",
    "county_scope": null,
    "tier": null
   },
   {
-   "id": "us-house-NY-17",
-   "title": "NY · New York · U.S. House District 17",
+   "id": "us-house-PA-01",
+   "title": "PA · Pennsylvania · U.S. House District 1",
    "candidates": [
     {
-     "name": "Cait Conley",
+     "name": "Bob Harvie",
      "party": "D",
-     "votes": 168215
+     "votes": 189926
     },
     {
-     "name": "Mike Lawler",
+     "name": "Brian Fitzpatrick",
      "party": "R",
-     "votes": 148717
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 342
+     "votes": 169255
     }
    ],
-   "margin": 6.15,
-   "reporting_pct": 98.379970544919,
-   "precincts": "668 of 679 precincts",
+   "margin": 5.76,
+   "reporting_pct": 100.0,
+   "precincts": "359 of 359 precincts",
    "modes": null,
    "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-05 23:12 UTC)",
+   "status": "Projected (AP (via NPR), 2026-11-04 05:37 UTC)",
    "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T20:14:21Z",
+   "as_of": "2026-12-08T17:47:27Z",
    "county_scope": null,
    "tier": null
   },
   {
-   "id": "us-house-NY-18",
-   "title": "NY · New York · U.S. House District 18",
+   "id": "us-house-PA-02",
+   "title": "PA · Pennsylvania · U.S. House District 2",
    "candidates": [
     {
-     "name": "Pat Ryan",
+     "name": "Brendan Boyle",
      "party": "D",
-     "votes": 172701
+     "votes": 150784
     },
     {
-     "name": "Jackie Auringer",
+     "name": "Jessica Arriaga",
      "party": "R",
-     "votes": 100672
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 200
+     "votes": 35663
     }
    ],
-   "margin": 26.33,
-   "reporting_pct": 97.59036144578313,
-   "precincts": "567 of 581 precincts",
+   "margin": 61.74,
+   "reporting_pct": 100.0,
+   "precincts": "737 of 737 precincts",
    "modes": null,
    "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 02:37 UTC)",
+   "status": "Projected (AP (via NPR), 2026-11-04 01:28 UTC)",
    "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T20:14:21Z",
+   "as_of": "2026-12-08T17:47:33Z",
    "county_scope": null,
    "tier": null
   },
   {
-   "id": "us-house-NY-19",
-   "title": "NY · New York · U.S. House District 19",
+   "id": "us-house-PA-03",
+   "title": "PA · Pennsylvania · U.S. House District 3",
    "candidates": [
     {
-     "name": "Josh Riley",
+     "name": "Chris Rabb",
      "party": "D",
-     "votes": 170125
+     "votes": 258437
     },
     {
-     "name": "Peter Oberacker",
-     "party": "R",
-     "votes": 125619
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 321
+     "name": "Dennis Mahoney",
+     "party": "I",
+     "votes": 17628
     }
    ],
-   "margin": 15.03,
-   "reporting_pct": 98.31804281345566,
-   "precincts": "643 of 654 precincts",
+   "margin": null,
+   "reporting_pct": 100.0,
+   "precincts": "885 of 885 precincts",
    "modes": null,
    "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 02:40 UTC)",
+   "status": "Projected (AP (via NPR), 2026-11-04 01:27 UTC)",
    "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T20:14:21Z",
+   "as_of": "2026-12-08T17:47:27Z",
    "county_scope": null,
    "tier": null
   },
   {
-   "id": "us-house-NY-20",
-   "title": "NY · New York · U.S. House District 20",
+   "id": "us-house-PA-04",
+   "title": "PA · Pennsylvania · U.S. House District 4",
    "candidates": [
     {
-     "name": "Paul Tonko",
+     "name": "Madeleine Dean",
      "party": "D",
-     "votes": 185282
+     "votes": 234271
     },
     {
-     "name": "Ralph Ambrosio",
+     "name": "Aurora Stuski",
      "party": "R",
-     "votes": 104942
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 255
+     "votes": 114012
     }
    ],
-   "margin": 27.66,
-   "reporting_pct": 97.3913043478261,
-   "precincts": "560 of 575 precincts",
+   "margin": 34.53,
+   "reporting_pct": 100.0,
+   "precincts": "385 of 385 precincts",
+   "modes": null,
+   "delta": null,
+   "status": "Projected (AP (via NPR), 2026-11-04 01:48 UTC)",
+   "source": "results_ap_via_npr",
+   "as_of": "2026-12-08T17:47:27Z",
+   "county_scope": null,
+   "tier": null
+  },
+  {
+   "id": "us-house-PA-05",
+   "title": "PA · Pennsylvania · U.S. House District 5",
+   "candidates": [
+    {
+     "name": "Mary Scanlon",
+     "party": "D",
+     "votes": 215985
+    },
+    {
+     "name": "Nick Manganaro",
+     "party": "R",
+     "votes": 83075
+    }
+   ],
+   "margin": 44.44,
+   "reporting_pct": 100.0,
+   "precincts": "525 of 525 precincts",
+   "modes": null,
+   "delta": null,
+   "status": "Projected (AP (via NPR), 2026-11-04 01:44 UTC)",
+   "source": "results_ap_via_npr",
+   "as_of": "2026-12-08T17:47:27Z",
+   "county_scope": null,
+   "tier": null
+  },
+  {
+   "id": "us-house-PA-06",
+   "title": "PA · Pennsylvania · U.S. House District 6",
+   "candidates": [
+    {
+     "name": "Chrissy Houlahan",
+     "party": "D",
+     "votes": 201244
+    },
+    {
+     "name": "Marty Young",
+     "party": "R",
+     "votes": 110843
+    }
+   ],
+   "margin": 28.97,
+   "reporting_pct": 100.0,
+   "precincts": "336 of 336 precincts",
+   "modes": null,
+   "delta": null,
+   "status": "Projected (AP (via NPR), 2026-11-04 02:17 UTC)",
+   "source": "results_ap_via_npr",
+   "as_of": "2026-12-08T17:47:27Z",
+   "county_scope": null,
+   "tier": null
+  },
+  {
+   "id": "us-house-PA-07",
+   "title": "PA · Pennsylvania · U.S. House District 7",
+   "candidates": [
+    {
+     "name": "Bob Brooks",
+     "party": "D",
+     "votes": 166667
+    },
+    {
+     "name": "Ryan Mackenzie",
+     "party": "R",
+     "votes": 129432
+    }
+   ],
+   "margin": 12.58,
+   "reporting_pct": 100.0,
+   "precincts": "367 of 367 precincts",
+   "modes": null,
+   "delta": null,
+   "status": "Projected (AP (via NPR), 2026-11-04 03:27 UTC)",
+   "source": "results_ap_via_npr",
+   "as_of": "2026-12-08T17:47:59Z",
+   "county_scope": null,
+   "tier": null
+  },
+  {
+   "id": "us-house-PA-08",
+   "title": "PA · Pennsylvania · U.S. House District 8",
+   "candidates": [
+    {
+     "name": "Paige Cognetti",
+     "party": "D",
+     "votes": 154060
+    },
+    {
+     "name": "Rob Bresnahan",
+     "party": "R",
+     "votes": 128739
+    }
+   ],
+   "margin": 8.95,
+   "reporting_pct": 100.0,
+   "precincts": "426 of 426 precincts",
+   "modes": null,
+   "delta": null,
+   "status": "Projected (AP (via NPR), 2026-11-04 03:41 UTC)",
+   "source": "results_ap_via_npr",
+   "as_of": "2026-12-08T17:47:28Z",
+   "county_scope": null,
+   "tier": null
+  },
+  {
+   "id": "us-house-PA-09",
+   "title": "PA · Pennsylvania · U.S. House District 9",
+   "candidates": [
+    {
+     "name": "Dan Meuser",
+     "party": "R",
+     "votes": 165916
+    },
+    {
+     "name": "Rachel Wallace",
+     "party": "D",
+     "votes": 104078
+    }
+   ],
+   "margin": -22.9,
+   "reporting_pct": 100.0,
+   "precincts": "560 of 560 precincts",
+   "modes": null,
+   "delta": null,
+   "status": "Projected (AP (via NPR), 2026-11-04 03:31 UTC)",
+   "source": "results_ap_via_npr",
+   "as_of": "2026-12-08T17:47:49Z",
+   "county_scope": null,
+   "tier": null
+  },
+  {
+   "id": "us-house-PA-10",
+   "title": "PA · Pennsylvania · U.S. House District 10",
+   "candidates": [
+    {
+     "name": "Janelle Stelson",
+     "party": "D",
+     "votes": 175175
+    },
+    {
+     "name": "Scott Perry",
+     "party": "R",
+     "votes": 142253
+    }
+   ],
+   "margin": 10.37,
+   "reporting_pct": 100.0,
+   "precincts": "340 of 340 precincts",
+   "modes": null,
+   "delta": null,
+   "status": "Projected (AP (via NPR), 2026-11-04 03:41 UTC)",
+   "source": "results_ap_via_npr",
+   "as_of": "2026-12-08T17:47:27Z",
+   "county_scope": null,
+   "tier": null
+  },
+  {
+   "id": "us-house-PA-11",
+   "title": "PA · Pennsylvania · U.S. House District 11",
+   "candidates": [
+    {
+     "name": "Lloyd Smucker",
+     "party": "R",
+     "votes": 167894
+    },
+    {
+     "name": "Nancy Mannion",
+     "party": "D",
+     "votes": 135225
+    }
+   ],
+   "margin": -10.78,
+   "reporting_pct": 100.0,
+   "precincts": "328 of 328 precincts",
+   "modes": null,
+   "delta": null,
+   "status": "Projected (AP (via NPR), 2026-11-04 03:55 UTC)",
+   "source": "results_ap_via_npr",
+   "as_of": "2026-12-08T17:47:27Z",
+   "county_scope": null,
+   "tier": null
+  },
+  {
+   "id": "us-house-PA-12",
+   "title": "PA · Pennsylvania · U.S. House District 12",
+   "candidates": [
+    {
+     "name": "Summer Lee",
+     "party": "D",
+     "votes": 197115
+    },
+    {
+     "name": "James Hayes",
+     "party": "R",
+     "votes": 102980
+    }
+   ],
+   "margin": 31.37,
+   "reporting_pct": 100.0,
+   "precincts": "863 of 863 precincts",
+   "modes": null,
+   "delta": null,
+   "status": "Projected (AP (via NPR), 2026-11-04 01:46 UTC)",
+   "source": "results_ap_via_npr",
+   "as_of": "2026-12-08T17:47:28Z",
+   "county_scope": null,
+   "tier": null
+  },
+  {
+   "id": "us-house-PA-13",
+   "title": "PA · Pennsylvania · U.S. House District 13",
+   "candidates": [
+    {
+     "name": "John Joyce",
+     "party": "R",
+     "votes": 189920
+    },
+    {
+     "name": "Beth Farnham",
+     "party": "D",
+     "votes": 91726
+    }
+   ],
+   "margin": -34.86,
+   "reporting_pct": 100.0,
+   "precincts": "543 of 543 precincts",
+   "modes": null,
+   "delta": null,
+   "status": "Projected (AP (via NPR), 2026-11-04 02:12 UTC)",
+   "source": "results_ap_via_npr",
+   "as_of": "2026-12-08T17:47:28Z",
+   "county_scope": null,
+   "tier": null
+  },
+  {
+   "id": "us-house-PA-14",
+   "title": "PA · Pennsylvania · U.S. House District 14",
+   "candidates": [
+    {
+     "name": "Guy Reschenthaler",
+     "party": "R",
+     "votes": 159503
+    },
+    {
+     "name": "Alan Bradstock",
+     "party": "D",
+     "votes": 118167
+    }
+   ],
+   "margin": -14.89,
+   "reporting_pct": 100.0,
+   "precincts": "613 of 613 precincts",
    "modes": null,
    "delta": null,
    "status": "Projected (AP (via NPR), 2026-11-04 03:40 UTC)",
    "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T20:14:21Z",
+   "as_of": "2026-12-08T17:47:28Z",
    "county_scope": null,
    "tier": null
   },
   {
-   "id": "us-house-NY-21",
-   "title": "NY · New York · U.S. House District 21",
+   "id": "us-house-PA-15",
+   "title": "PA · Pennsylvania · U.S. House District 15",
    "candidates": [
     {
-     "name": "Anthony Constantino",
+     "name": "Glenn Thompson",
      "party": "R",
-     "votes": 141645
+     "votes": 171287
     },
     {
-     "name": "Blake Gendebien",
+     "name": "Ray Bilger",
      "party": "D",
-     "votes": 137370
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 663
+     "votes": 97263
     }
    ],
-   "margin": -1.53,
-   "reporting_pct": 97.63406940063092,
-   "precincts": "619 of 634 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-06 16:23 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T20:14:21Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-NY-22",
-   "title": "NY · New York · U.S. House District 22",
-   "candidates": [
-    {
-     "name": "John Mannion",
-     "party": "D",
-     "votes": 164540
-    },
-    {
-     "name": "Kailee Buller",
-     "party": "R",
-     "votes": 115736
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 229
-    }
-   ],
-   "margin": 17.4,
-   "reporting_pct": 98.97810218978103,
-   "precincts": "678 of 685 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 02:55 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T20:14:21Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-NY-23",
-   "title": "NY · New York · U.S. House District 23",
-   "candidates": [
-    {
-     "name": "Nicholas Langworthy",
-     "party": "R",
-     "votes": 184218
-    },
-    {
-     "name": "Aaron Gies",
-     "party": "D",
-     "votes": 122150
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 154
-    }
-   ],
-   "margin": -20.25,
-   "reporting_pct": 98.76760563380282,
-   "precincts": "561 of 568 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 03:49 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T20:14:21Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-NY-24",
-   "title": "NY · New York · U.S. House District 24",
-   "candidates": [
-    {
-     "name": "Claudia Tenney",
-     "party": "R",
-     "votes": 172200
-    },
-    {
-     "name": "Alissa Ellman",
-     "party": "D",
-     "votes": 113171
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 146
-    }
-   ],
-   "margin": -20.67,
-   "reporting_pct": 96.43435980551054,
-   "precincts": "595 of 617 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 04:11 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T20:14:21Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-NY-25",
-   "title": "NY · New York · U.S. House District 25",
-   "candidates": [
-    {
-     "name": "Joseph Morelle",
-     "party": "D",
-     "votes": 176500
-    },
-    {
-     "name": "Virginia McIntyre",
-     "party": "R",
-     "votes": 103471
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 775
-    }
-   ],
-   "margin": 26.01,
-   "reporting_pct": 98.06835066864785,
-   "precincts": "660 of 673 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 02:38 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T20:14:21Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-NY-26",
-   "title": "NY · New York · U.S. House District 26",
-   "candidates": [
-    {
-     "name": "Timothy Kennedy",
-     "party": "D",
-     "votes": 167886
-    },
-    {
-     "name": "Dennis Hannon",
-     "party": "R",
-     "votes": 85536
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 383
-    }
-   ],
-   "margin": 32.45,
-   "reporting_pct": 98.86363636363636,
-   "precincts": "522 of 528 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 02:53 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T20:14:21Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-OH-01",
-   "title": "OH · Ohio · U.S. House District 1",
-   "candidates": [
-    {
-     "name": "Greg Landsman",
-     "party": "D",
-     "votes": 181306
-    },
-    {
-     "name": "Eric Conroy",
-     "party": "R",
-     "votes": 141155
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 8925
-    }
-   ],
-   "margin": 12.12,
+   "margin": -27.56,
    "reporting_pct": 100.0,
-   "precincts": "553 of 553 precincts",
+   "precincts": "657 of 657 precincts",
    "modes": null,
    "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 03:35 UTC)",
+   "status": "Projected (AP (via NPR), 2026-11-04 02:28 UTC)",
    "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T19:23:11Z",
+   "as_of": "2026-12-08T17:47:50Z",
    "county_scope": null,
    "tier": null
   },
   {
-   "id": "us-house-OH-02",
-   "title": "OH · Ohio · U.S. House District 2",
+   "id": "us-house-PA-16",
+   "title": "PA · Pennsylvania · U.S. House District 16",
    "candidates": [
     {
-     "name": "David Taylor",
+     "name": "Mike Kelly",
      "party": "R",
-     "votes": 177867
+     "votes": 154693
     },
     {
-     "name": "Jen Mazzuckelli",
+     "name": "Justin Wagner",
      "party": "D",
-     "votes": 99696
+     "votes": 132690
     }
    ],
-   "margin": -28.16,
+   "margin": -7.66,
    "reporting_pct": 100.0,
-   "precincts": "715 of 715 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 02:06 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T19:23:51Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-OH-03",
-   "title": "OH · Ohio · U.S. House District 3",
-   "candidates": [
-    {
-     "name": "Joyce Beatty",
-     "party": "D",
-     "votes": 240996
-    },
-    {
-     "name": "Cleophus Dulaney",
-     "party": "R",
-     "votes": 70035
-    }
-   ],
-   "margin": 54.97,
-   "reporting_pct": 100.0,
-   "precincts": "543 of 543 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 00:42 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T19:23:12Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-OH-04",
-   "title": "OH · Ohio · U.S. House District 4",
-   "candidates": [
-    {
-     "name": "Jim Jordan",
-     "party": "R",
-     "votes": 199574
-    },
-    {
-     "name": "Joshua Kolasinski",
-     "party": "D",
-     "votes": 97075
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 13190
-    }
-   ],
-   "margin": -33.08,
-   "reporting_pct": 100.0,
-   "precincts": "626 of 626 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 01:58 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T19:23:55Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-OH-05",
-   "title": "OH · Ohio · U.S. House District 5",
-   "candidates": [
-    {
-     "name": "Bob Latta",
-     "party": "R",
-     "votes": 165174
-    },
-    {
-     "name": "Brian Shaver",
-     "party": "D",
-     "votes": 130241
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 8885
-    }
-   ],
-   "margin": -11.48,
-   "reporting_pct": 100.0,
-   "precincts": "601 of 601 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 02:56 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T19:23:55Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-OH-06",
-   "title": "OH · Ohio · U.S. House District 6",
-   "candidates": [
-    {
-     "name": "Michael Rulli",
-     "party": "R",
-     "votes": 165400
-    },
-    {
-     "name": "Elizabeth Kirtley",
-     "party": "D",
-     "votes": 108769
-    }
-   ],
-   "margin": -20.66,
-   "reporting_pct": 100.0,
-   "precincts": "645 of 645 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 02:35 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T19:23:53Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-OH-07",
-   "title": "OH · Ohio · U.S. House District 7",
-   "candidates": [
-    {
-     "name": "Brian Poindexter",
-     "party": "D",
-     "votes": 183279
-    },
-    {
-     "name": "Max Miller",
-     "party": "R",
-     "votes": 149965
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 252
-    }
-   ],
-   "margin": 9.99,
-   "reporting_pct": 100.0,
-   "precincts": "543 of 543 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 06:23 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T19:23:44Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-OH-08",
-   "title": "OH · Ohio · U.S. House District 8",
-   "candidates": [
-    {
-     "name": "Warren Davidson",
-     "party": "R",
-     "votes": 170883
-    },
-    {
-     "name": "Vanessa Enoch",
-     "party": "D",
-     "votes": 158531
-    }
-   ],
-   "margin": -3.75,
-   "reporting_pct": 100.0,
-   "precincts": "622 of 622 precincts",
+   "precincts": "487 of 487 precincts",
    "modes": null,
    "delta": null,
    "status": "Projected (AP (via NPR), 2026-11-04 04:03 UTC)",
    "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T19:23:55Z",
+   "as_of": "2026-12-08T17:47:28Z",
    "county_scope": null,
    "tier": null
   },
   {
-   "id": "us-house-OH-09",
-   "title": "OH · Ohio · U.S. House District 9",
+   "id": "us-house-PA-17",
+   "title": "PA · Pennsylvania · U.S. House District 17",
    "candidates": [
     {
-     "name": "Marcy Kaptur",
+     "name": "Chris Deluzio",
      "party": "D",
-     "votes": 163253
+     "votes": 209838
     },
     {
-     "name": "Derek Merrin",
+     "name": "Tony Guy",
      "party": "R",
-     "votes": 143238
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 177
+     "votes": 123420
     }
    ],
-   "margin": 6.53,
+   "margin": 25.93,
    "reporting_pct": 100.0,
-   "precincts": "564 of 564 precincts",
+   "precincts": "677 of 677 precincts",
    "modes": null,
    "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 07:53 UTC)",
+   "status": "Projected (AP (via NPR), 2026-11-04 02:01 UTC)",
    "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T19:23:54Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-OH-10",
-   "title": "OH · Ohio · U.S. House District 10",
-   "candidates": [
-    {
-     "name": "Kristina Knickerbocker",
-     "party": "D",
-     "votes": 153660
-    },
-    {
-     "name": "Mike Turner",
-     "party": "R",
-     "votes": 146906
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 9147
-    }
-   ],
-   "margin": 2.18,
-   "reporting_pct": 100.0,
-   "precincts": "593 of 593 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-05 19:39 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T19:23:49Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-OH-11",
-   "title": "OH · Ohio · U.S. House District 11",
-   "candidates": [
-    {
-     "name": "Shontel Brown",
-     "party": "D",
-     "votes": 225788
-    },
-    {
-     "name": "Mike Kirchner",
-     "party": "R",
-     "votes": 44172
-    }
-   ],
-   "margin": 67.28,
-   "reporting_pct": 100.0,
-   "precincts": "565 of 565 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 00:52 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T19:23:12Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-OH-12",
-   "title": "OH · Ohio · U.S. House District 12",
-   "candidates": [
-    {
-     "name": "Troy Balderson",
-     "party": "R",
-     "votes": 194548
-    },
-    {
-     "name": "Jerrad Christian",
-     "party": "D",
-     "votes": 133768
-    }
-   ],
-   "margin": -18.51,
-   "reporting_pct": 100.0,
-   "precincts": "581 of 581 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 02:35 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T19:23:53Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-OH-13",
-   "title": "OH · Ohio · U.S. House District 13",
-   "candidates": [
-    {
-     "name": "Emilia Sykes",
-     "party": "D",
-     "votes": 194874
-    },
-    {
-     "name": "Carey Coleman",
-     "party": "R",
-     "votes": 123702
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 5231
-    }
-   ],
-   "margin": 21.98,
-   "reporting_pct": 100.0,
-   "precincts": "552 of 552 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 00:48 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T19:23:52Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-OH-14",
-   "title": "OH · Ohio · U.S. House District 14",
-   "candidates": [
-    {
-     "name": "David Joyce",
-     "party": "R",
-     "votes": 181429
-    },
-    {
-     "name": "Maria Jukic",
-     "party": "D",
-     "votes": 148749
-    }
-   ],
-   "margin": -9.9,
-   "reporting_pct": 100.0,
-   "precincts": "640 of 640 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 03:06 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T19:23:11Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-OH-15",
-   "title": "OH · Ohio · U.S. House District 15",
-   "candidates": [
-    {
-     "name": "Don Leonard",
-     "party": "D",
-     "votes": 153303
-    },
-    {
-     "name": "Mike Carey",
-     "party": "R",
-     "votes": 131908
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 8483
-    }
-   ],
-   "margin": 7.28,
-   "reporting_pct": 100.0,
-   "precincts": "539 of 539 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 03:52 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T19:23:12Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-VA-01",
-   "title": "VA · Virginia · U.S. House District 1",
-   "candidates": [
-    {
-     "name": "Shannon Taylor",
-     "party": "D",
-     "votes": 212154
-    },
-    {
-     "name": "Robert Wittman",
-     "party": "R",
-     "votes": 200047
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 1021
-    }
-   ],
-   "margin": 2.93,
-   "reporting_pct": 100.0,
-   "precincts": "221 of 221 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-05 16:59 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T20:10:05Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-VA-02",
-   "title": "VA · Virginia · U.S. House District 2",
-   "candidates": [
-    {
-     "name": "Elaine Luria",
-     "party": "D",
-     "votes": 182933
-    },
-    {
-     "name": "Jen Kiggans",
-     "party": "R",
-     "votes": 152130
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 8465
-    }
-   ],
-   "margin": 8.97,
-   "reporting_pct": 100.0,
-   "precincts": "222 of 222 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 04:47 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T20:10:05Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-VA-03",
-   "title": "VA · Virginia · U.S. House District 3",
-   "candidates": [
-    {
-     "name": "Robert Scott",
-     "party": "D",
-     "votes": 186251
-    },
-    {
-     "name": "Edwin Rivera",
-     "party": "R",
-     "votes": 60387
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 8818
-    }
-   ],
-   "margin": 49.27,
-   "reporting_pct": 100.0,
-   "precincts": "186 of 186 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 01:08 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T20:10:06Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-VA-04",
-   "title": "VA · Virginia · U.S. House District 4",
-   "candidates": [
-    {
-     "name": "Jennifer McClellan",
-     "party": "D",
-     "votes": 230609
-    },
-    {
-     "name": "Robert Murray",
-     "party": "R",
-     "votes": 81794
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 5051
-    }
-   ],
-   "margin": 46.88,
-   "reporting_pct": 100.0,
-   "precincts": "250 of 250 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 01:33 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T20:10:05Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-VA-05",
-   "title": "VA · Virginia · U.S. House District 5",
-   "candidates": [
-    {
-     "name": "John McGuire",
-     "party": "R",
-     "votes": 184142
-    },
-    {
-     "name": "Tom Perriello",
-     "party": "D",
-     "votes": 178403
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 6741
-    }
-   ],
-   "margin": -1.55,
-   "reporting_pct": 100.0,
-   "precincts": "304 of 304 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-05 16:59 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T20:10:05Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-VA-06",
-   "title": "VA · Virginia · U.S. House District 6",
-   "candidates": [
-    {
-     "name": "Ben Cline",
-     "party": "R",
-     "votes": 177180
-    },
-    {
-     "name": "Beth Macy",
-     "party": "D",
-     "votes": 144195
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 625
-    }
-   ],
-   "margin": -10.24,
-   "reporting_pct": 100.0,
-   "precincts": "250 of 250 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 02:10 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T20:10:05Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-VA-07",
-   "title": "VA · Virginia · U.S. House District 7",
-   "candidates": [
-    {
-     "name": "Eugene Vindman",
-     "party": "D",
-     "votes": 196075
-    },
-    {
-     "name": "Doug Ollivant",
-     "party": "R",
-     "votes": 122195
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 8528
-    }
-   ],
-   "margin": 22.61,
-   "reporting_pct": 100.0,
-   "precincts": "192 of 192 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 01:40 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T20:10:07Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-VA-08",
-   "title": "VA · Virginia · U.S. House District 8",
-   "candidates": [
-    {
-     "name": "Donald Beyer",
-     "party": "D",
-     "votes": 259261
-    },
-    {
-     "name": "Tony Sabio",
-     "party": "R",
-     "votes": 57992
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 8920
-    }
-   ],
-   "margin": 61.71,
-   "reporting_pct": 100.0,
-   "precincts": "172 of 172 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 01:05 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T20:10:07Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-VA-09",
-   "title": "VA · Virginia · U.S. House District 9",
-   "candidates": [
-    {
-     "name": "H. Griffith",
-     "party": "R",
-     "votes": 195488
-    },
-    {
-     "name": "Joy Powers",
-     "party": "D",
-     "votes": 103147
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 610
-    }
-   ],
-   "margin": -30.86,
-   "reporting_pct": 100.0,
-   "precincts": "362 of 362 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 01:29 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T20:10:07Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-VA-10",
-   "title": "VA · Virginia · U.S. House District 10",
-   "candidates": [
-    {
-     "name": "Suhas Subramanyam",
-     "party": "D",
-     "votes": 207223
-    },
-    {
-     "name": "Dave Beckwith",
-     "party": "R",
-     "votes": 122089
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 6802
-    }
-   ],
-   "margin": 25.33,
-   "reporting_pct": 100.0,
-   "precincts": "197 of 197 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 01:03 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T20:10:06Z",
-   "county_scope": null,
-   "tier": null
-  },
-  {
-   "id": "us-house-VA-11",
-   "title": "VA · Virginia · U.S. House District 11",
-   "candidates": [
-    {
-     "name": "James Walkinshaw",
-     "party": "D",
-     "votes": 256593
-    },
-    {
-     "name": "Arthur Purves",
-     "party": "R",
-     "votes": 83080
-    },
-    {
-     "name": "Other (AP aggregate)",
-     "party": "O",
-     "votes": 5472
-    }
-   ],
-   "margin": 50.27,
-   "reporting_pct": 100.0,
-   "precincts": "181 of 181 precincts",
-   "modes": null,
-   "delta": null,
-   "status": "Projected (AP (via NPR), 2026-11-04 02:10 UTC)",
-   "source": "results_ap_via_npr",
-   "as_of": "2026-12-07T20:10:06Z",
+   "as_of": "2026-12-08T17:47:28Z",
    "county_scope": null,
    "tier": null
   }
