@@ -75,7 +75,7 @@
     "note": "expected 2026 wins, polls-as-is preset"
    },
    "house": null,
-   "built_at": "2026-12-07T11:29:30Z"
+   "built_at": "2026-12-08T00:48:01Z"
   }
  },
  "senate_2026": [
@@ -914,10 +914,10 @@
     "date": "2026-10-20",
     "url": "https://www.cookpolitical.com/ratings/senate-race-ratings"
    },
-   "sim_p_dem": 0.862,
+   "sim_p_dem": 0.867,
    "sim_basis": "polls+rating",
-   "poll_margin": 5.6,
-   "poll_n": 11
+   "poll_margin": 5.8,
+   "poll_n": 10
   },
   {
    "id": "us-senate-MN",
@@ -1371,10 +1371,10 @@
     "date": "2026-10-20",
     "url": "https://www.cookpolitical.com/ratings/senate-race-ratings"
    },
-   "sim_p_dem": 0.995,
+   "sim_p_dem": 0.993,
    "sim_basis": "polls+rating",
-   "poll_margin": 12.1,
-   "poll_n": 8
+   "poll_margin": 12.0,
+   "poll_n": 7
   },
   {
    "id": "us-senate-OK",
@@ -1550,10 +1550,9 @@
     "date": "2026-10-20",
     "url": "https://www.cookpolitical.com/ratings/senate-race-ratings"
    },
-   "sim_p_dem": 1.0,
-   "sim_basis": "polls+rating",
-   "poll_margin": 29.0,
-   "poll_n": 2
+   "sim_p_dem": 0.987,
+   "sim_basis": "rating",
+   "poll_margin": null
   },
   {
    "id": "us-senate-SC",
@@ -1806,10 +1805,10 @@
     "date": "2026-10-20",
     "url": "https://www.cookpolitical.com/ratings/senate-race-ratings"
    },
-   "sim_p_dem": 0.732,
+   "sim_p_dem": 0.731,
    "sim_basis": "polls+rating",
    "poll_margin": 3.0,
-   "poll_n": 18
+   "poll_n": 17
   },
   {
    "id": "us-senate-VA",
@@ -3541,10 +3540,9 @@
     "date": "2026-10-27",
     "url": "https://www.cookpolitical.com/ratings/governor-race-ratings"
    },
-   "sim_p_dem": 1.0,
-   "sim_basis": "polls+rating",
-   "poll_margin": 40.8,
-   "poll_n": 2
+   "sim_p_dem": 0.987,
+   "sim_basis": "rating",
+   "poll_margin": null
   },
   {
    "id": "gov-SC",
@@ -3809,7 +3807,7 @@
    "sim_p_dem": 0.267,
    "sim_basis": "polls+rating",
    "poll_margin": -2.4,
-   "poll_n": 16
+   "poll_n": 15
   },
   {
    "id": "gov-VT",
@@ -4825,7 +4823,7 @@
    "note": "expected 2026 wins, polls-as-is preset"
   },
   "house": null,
-  "built_at": "2026-12-07T11:29:30Z"
+  "built_at": "2026-12-08T00:48:01Z"
  },
  "mi_legislature": {
   "_layer": "contests",
