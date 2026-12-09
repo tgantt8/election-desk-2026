@@ -1,6 +1,6 @@
 {
  "_layer": "scenarios",
- "built_at": "2026-12-08T23:31:23Z",
+ "built_at": "2026-12-09T07:57:48Z",
  "disclaimer": "Scenarios layer: model estimates built from the polls and ratings layers. Not a call, not a result, never written to results or calls.",
  "n_sims": 10000,
  "seed": 20261103,
@@ -1055,11 +1055,11 @@
    "state": "AZ",
    "region": "West",
    "holder_party": "D",
-   "mu": 5.2,
-   "s_race": 4.27,
+   "mu": 5.02,
+   "s_race": 4.86,
    "basis": "polls+rating",
-   "poll_margin": 5.8,
-   "n_polls": 4,
+   "poll_margin": 5.7,
+   "n_polls": 3,
    "rating_label": "Lean D",
    "rating_rater": "Cook Political Report",
    "rating_date": "2026-10-27",
@@ -1671,11 +1671,11 @@
    "state": "OH",
    "region": "Midwest",
    "holder_party": "R",
-   "mu": 4.34,
+   "mu": 4.25,
    "s_race": 3.2,
    "basis": "polls+rating",
-   "poll_margin": 4.4,
-   "n_polls": 11,
+   "poll_margin": 4.3,
+   "n_polls": 10,
    "rating_label": "Lean D",
    "rating_rater": "Cook Political Report",
    "rating_date": "2026-10-27",
@@ -2322,7 +2322,7 @@
   }
  ],
  "excluded": [],
- "inputs_hash": "a83efe282707",
+ "inputs_hash": "b7a3eaac2d51",
  "house_baselines": {
   "districts_with_2024_on_2026_lines_baseline": 0,
   "districts_with_public_rating": 13,
@@ -2891,16 +2891,16 @@
      "race": "gov-AZ",
      "office": "governor",
      "state": "AZ",
-     "p_dem": 0.835,
-     "margin_mean": 5.1,
+     "p_dem": 0.807,
+     "margin_mean": 4.9,
      "margin_p10_p50_p90": [
-      -1.6,
-      5.2,
-      11.8
+      -2.4,
+      5.0,
+      12.3
      ],
      "basis": "polls+rating",
-     "mu": 5.2,
-     "s_race": 4.27
+     "mu": 5.02,
+     "s_race": 4.86
     },
     {
      "race": "gov-AR",
@@ -3221,15 +3221,15 @@
      "race": "gov-OH",
      "office": "governor",
      "state": "OH",
-     "p_dem": 0.838,
-     "margin_mean": 4.3,
+     "p_dem": 0.834,
+     "margin_mean": 4.2,
      "margin_p10_p50_p90": [
-      -1.3,
+      -1.4,
       4.3,
-      9.9
+      9.8
      ],
      "basis": "polls+rating",
-     "mu": 4.34,
+     "mu": 4.25,
      "s_race": 3.2
     },
     {
@@ -3657,7 +3657,7 @@
    },
    "governors": {
     "races": 36,
-    "expected_dem_wins": 21.22,
+    "expected_dem_wins": 21.19,
     "dem_wins_p10_p50_p90": [
      17,
      21,
@@ -4231,16 +4231,16 @@
      "race": "gov-AZ",
      "office": "governor",
      "state": "AZ",
-     "p_dem": 0.941,
-     "margin_mean": 8.1,
+     "p_dem": 0.918,
+     "margin_mean": 7.9,
      "margin_p10_p50_p90": [
-      1.4,
-      8.2,
-      14.8
+      0.6,
+      8.0,
+      15.3
      ],
      "basis": "polls+rating",
-     "mu": 5.2,
-     "s_race": 4.27
+     "mu": 5.02,
+     "s_race": 4.86
     },
     {
      "race": "gov-AR",
@@ -4561,15 +4561,15 @@
      "race": "gov-OH",
      "office": "governor",
      "state": "OH",
-     "p_dem": 0.957,
-     "margin_mean": 7.3,
+     "p_dem": 0.955,
+     "margin_mean": 7.2,
      "margin_p10_p50_p90": [
-      1.7,
+      1.6,
       7.3,
-      12.9
+      12.8
      ],
      "basis": "polls+rating",
-     "mu": 4.34,
+     "mu": 4.25,
      "s_race": 3.2
     },
     {
@@ -4995,7 +4995,7 @@
    },
    "governors": {
     "races": 36,
-    "expected_dem_wins": 24.01,
+    "expected_dem_wins": 23.98,
     "dem_wins_p10_p50_p90": [
      20,
      24,
@@ -5569,16 +5569,16 @@
      "race": "gov-AZ",
      "office": "governor",
      "state": "AZ",
-     "p_dem": 0.66,
-     "margin_mean": 2.1,
+     "p_dem": 0.633,
+     "margin_mean": 1.9,
      "margin_p10_p50_p90": [
-      -4.6,
-      2.2,
-      8.8
+      -5.4,
+      2.0,
+      9.3
      ],
      "basis": "polls+rating",
-     "mu": 5.2,
-     "s_race": 4.27
+     "mu": 5.02,
+     "s_race": 4.86
     },
     {
      "race": "gov-AR",
@@ -5899,15 +5899,15 @@
      "race": "gov-OH",
      "office": "governor",
      "state": "OH",
-     "p_dem": 0.619,
-     "margin_mean": 1.3,
+     "p_dem": 0.611,
+     "margin_mean": 1.2,
      "margin_p10_p50_p90": [
-      -4.3,
+      -4.4,
       1.3,
-      6.9
+      6.8
      ],
      "basis": "polls+rating",
-     "mu": 4.34,
+     "mu": 4.25,
      "s_race": 3.2
     },
     {
@@ -6335,9 +6335,9 @@
    },
    "governors": {
     "races": 36,
-    "expected_dem_wins": 18.39,
+    "expected_dem_wins": 18.35,
     "dem_wins_p10_p50_p90": [
-     15,
+     14,
      18,
      22
     ]
@@ -6909,16 +6909,16 @@
      "race": "gov-AZ",
      "office": "governor",
      "state": "AZ",
-     "p_dem": 0.829,
-     "margin_mean": 5.0,
+     "p_dem": 0.798,
+     "margin_mean": 4.8,
      "margin_p10_p50_p90": [
-      -1.8,
-      5.0,
-      11.7
+      -2.6,
+      4.8,
+      12.1
      ],
      "basis": "polls+rating",
-     "mu": 5.2,
-     "s_race": 4.27
+     "mu": 5.02,
+     "s_race": 4.86
     },
     {
      "race": "gov-AR",
@@ -7239,15 +7239,15 @@
      "race": "gov-OH",
      "office": "governor",
      "state": "OH",
-     "p_dem": 0.83,
-     "margin_mean": 4.2,
+     "p_dem": 0.825,
+     "margin_mean": 4.1,
      "margin_p10_p50_p90": [
-      -1.4,
-      4.2,
+      -1.5,
+      4.1,
       9.7
      ],
      "basis": "polls+rating",
-     "mu": 4.34,
+     "mu": 4.25,
      "s_race": 3.2
     },
     {
@@ -7675,7 +7675,7 @@
    },
    "governors": {
     "races": 36,
-    "expected_dem_wins": 21.08,
+    "expected_dem_wins": 21.04,
     "dem_wins_p10_p50_p90": [
      17,
      21,
@@ -8249,16 +8249,16 @@
      "race": "gov-AZ",
      "office": "governor",
      "state": "AZ",
-     "p_dem": 0.769,
-     "margin_mean": 3.8,
+     "p_dem": 0.738,
+     "margin_mean": 3.6,
      "margin_p10_p50_p90": [
-      -2.9,
-      3.8,
-      10.5
+      -3.7,
+      3.6,
+      10.9
      ],
      "basis": "polls+rating",
-     "mu": 5.2,
-     "s_race": 4.27
+     "mu": 5.02,
+     "s_race": 4.86
     },
     {
      "race": "gov-AR",
@@ -8579,15 +8579,15 @@
      "race": "gov-OH",
      "office": "governor",
      "state": "OH",
-     "p_dem": 0.755,
-     "margin_mean": 3.0,
+     "p_dem": 0.748,
+     "margin_mean": 2.9,
      "margin_p10_p50_p90": [
-      -2.6,
-      3.0,
-      8.6
+      -2.7,
+      2.9,
+      8.5
      ],
      "basis": "polls+rating",
-     "mu": 4.34,
+     "mu": 4.25,
      "s_race": 3.2
     },
     {
@@ -9014,7 +9014,7 @@
    },
    "governors": {
     "races": 36,
-    "expected_dem_wins": 19.97,
+    "expected_dem_wins": 19.93,
     "dem_wins_p10_p50_p90": [
      16,
      20,
