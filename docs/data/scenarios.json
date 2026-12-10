@@ -1,6 +1,6 @@
 {
  "_layer": "scenarios",
- "built_at": "2026-12-09T23:26:21Z",
+ "built_at": "2026-12-10T11:35:24Z",
  "disclaimer": "Scenarios layer: model estimates built from the polls and ratings layers. Not a call, not a result, never written to results or calls.",
  "n_sims": 10000,
  "seed": 20261103,
@@ -1195,11 +1195,11 @@
    "state": "FL",
    "region": "South",
    "holder_party": "R",
-   "mu": -3.2,
-   "s_race": 3.2,
+   "mu": -3.4,
+   "s_race": 3.59,
    "basis": "polls+rating",
-   "poll_margin": -3.0,
-   "n_polls": 8,
+   "poll_margin": -3.2,
+   "n_polls": 6,
    "rating_label": "Lean R",
    "rating_rater": "Cook Political Report",
    "rating_date": "2026-10-27",
@@ -2322,7 +2322,7 @@
   }
  ],
  "excluded": [],
- "inputs_hash": "b7a3eaac2d51",
+ "inputs_hash": "3c64c163d3d2",
  "house_baselines": {
   "districts_with_2024_on_2026_lines_baseline": 0,
   "districts_with_public_rating": 13,
@@ -2966,16 +2966,16 @@
      "race": "gov-FL",
      "office": "governor",
      "state": "FL",
-     "p_dem": 0.229,
-     "margin_mean": -3.2,
+     "p_dem": 0.23,
+     "margin_mean": -3.4,
      "margin_p10_p50_p90": [
-      -8.9,
-      -3.2,
-      2.4
+      -9.4,
+      -3.4,
+      2.6
      ],
      "basis": "polls+rating",
-     "mu": -3.2,
-     "s_race": 3.2
+     "mu": -3.4,
+     "s_race": 3.59
     },
     {
      "race": "gov-GA",
@@ -4306,16 +4306,16 @@
      "race": "gov-FL",
      "office": "governor",
      "state": "FL",
-     "p_dem": 0.482,
-     "margin_mean": -0.2,
+     "p_dem": 0.464,
+     "margin_mean": -0.4,
      "margin_p10_p50_p90": [
-      -5.9,
-      -0.2,
-      5.4
+      -6.4,
+      -0.4,
+      5.6
      ],
      "basis": "polls+rating",
-     "mu": -3.2,
-     "s_race": 3.2
+     "mu": -3.4,
+     "s_race": 3.59
     },
     {
      "race": "gov-GA",
@@ -4995,7 +4995,7 @@
    },
    "governors": {
     "races": 36,
-    "expected_dem_wins": 23.98,
+    "expected_dem_wins": 23.96,
     "dem_wins_p10_p50_p90": [
      20,
      24,
@@ -5644,16 +5644,16 @@
      "race": "gov-FL",
      "office": "governor",
      "state": "FL",
-     "p_dem": 0.078,
-     "margin_mean": -6.2,
+     "p_dem": 0.084,
+     "margin_mean": -6.4,
      "margin_p10_p50_p90": [
-      -11.9,
-      -6.2,
-      -0.6
+      -12.4,
+      -6.4,
+      -0.4
      ],
      "basis": "polls+rating",
-     "mu": -3.2,
-     "s_race": 3.2
+     "mu": -3.4,
+     "s_race": 3.59
     },
     {
      "race": "gov-GA",
@@ -6335,7 +6335,7 @@
    },
    "governors": {
     "races": 36,
-    "expected_dem_wins": 18.35,
+    "expected_dem_wins": 18.36,
     "dem_wins_p10_p50_p90": [
      14,
      18,
@@ -6984,16 +6984,16 @@
      "race": "gov-FL",
      "office": "governor",
      "state": "FL",
-     "p_dem": 0.219,
-     "margin_mean": -3.4,
+     "p_dem": 0.222,
+     "margin_mean": -3.6,
      "margin_p10_p50_p90": [
-      -9.0,
-      -3.3,
-      2.3
+      -9.6,
+      -3.5,
+      2.5
      ],
      "basis": "polls+rating",
-     "mu": -3.2,
-     "s_race": 3.2
+     "mu": -3.4,
+     "s_race": 3.59
     },
     {
      "race": "gov-GA",
@@ -7675,7 +7675,7 @@
    },
    "governors": {
     "races": 36,
-    "expected_dem_wins": 21.04,
+    "expected_dem_wins": 21.05,
     "dem_wins_p10_p50_p90": [
      17,
      21,
@@ -8324,16 +8324,16 @@
      "race": "gov-FL",
      "office": "governor",
      "state": "FL",
-     "p_dem": 0.15,
-     "margin_mean": -4.5,
+     "p_dem": 0.155,
+     "margin_mean": -4.7,
      "margin_p10_p50_p90": [
-      -10.2,
-      -4.5,
-      1.1
+      -10.8,
+      -4.7,
+      1.3
      ],
      "basis": "polls+rating",
-     "mu": -3.2,
-     "s_race": 3.2
+     "mu": -3.4,
+     "s_race": 3.59
     },
     {
      "race": "gov-GA",
@@ -9014,7 +9014,7 @@
    },
    "governors": {
     "races": 36,
-    "expected_dem_wins": 19.93,
+    "expected_dem_wins": 19.94,
     "dem_wins_p10_p50_p90": [
      16,
      20,
