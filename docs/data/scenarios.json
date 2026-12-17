@@ -1,6 +1,6 @@
 {
  "_layer": "scenarios",
- "built_at": "2026-12-16T22:12:16Z",
+ "built_at": "2026-12-17T02:49:35Z",
  "disclaimer": "Scenarios layer: model estimates built from the polls and ratings layers. Not a call, not a result, never written to results or calls.",
  "n_sims": 10000,
  "seed": 20261103,
@@ -19,11 +19,11 @@
    "state": "AL",
    "region": "South",
    "holder_party": "R",
-   "mu": -12.8,
-   "s_race": 5.85,
-   "basis": "polls+rating",
-   "poll_margin": -10.6,
-   "n_polls": 2,
+   "mu": -15.0,
+   "s_race": 6.0,
+   "basis": "rating",
+   "poll_margin": null,
+   "n_polls": 1,
    "rating_label": "Solid R",
    "rating_rater": "Cook Political Report",
    "rating_date": "2026-10-20",
@@ -159,11 +159,11 @@
    "state": "GA",
    "region": "South",
    "holder_party": "D",
-   "mu": 8.27,
-   "s_race": 4.27,
+   "mu": 8.36,
+   "s_race": 4.86,
    "basis": "polls+rating",
-   "poll_margin": 8.4,
-   "n_polls": 4,
+   "poll_margin": 8.6,
+   "n_polls": 3,
    "rating_label": "Likely D",
    "rating_rater": "Cook Political Report",
    "rating_date": "2026-10-20",
@@ -383,11 +383,11 @@
    "state": "MA",
    "region": "Northeast",
    "holder_party": "D",
-   "mu": 20.7,
-   "s_race": 4.86,
+   "mu": 19.35,
+   "s_race": 5.85,
    "basis": "polls+rating",
-   "poll_margin": 24.5,
-   "n_polls": 3,
+   "poll_margin": 23.7,
+   "n_polls": 2,
    "rating_label": "Solid D",
    "rating_rater": "Cook Political Report",
    "rating_date": "2026-10-20",
@@ -1223,11 +1223,11 @@
    "state": "GA",
    "region": "South",
    "holder_party": "R",
-   "mu": -0.27,
-   "s_race": 4.27,
+   "mu": -0.12,
+   "s_race": 4.86,
    "basis": "polls+rating",
-   "poll_margin": -0.4,
-   "n_polls": 4,
+   "poll_margin": -0.2,
+   "n_polls": 3,
    "rating_label": "Toss-up",
    "rating_rater": "Cook Political Report",
    "rating_date": "2026-10-27",
@@ -2322,7 +2322,7 @@
   }
  ],
  "excluded": [],
- "inputs_hash": "62635938be1b",
+ "inputs_hash": "938941114bd6",
  "house_baselines": {
   "districts_with_2024_on_2026_lines_baseline": 0,
   "districts_with_public_rating": 13,
@@ -2336,16 +2336,16 @@
      "race": "us-senate-AL",
      "office": "senate",
      "state": "AL",
-     "p_dem": 0.026,
-     "margin_mean": -12.9,
+     "p_dem": 0.012,
+     "margin_mean": -15.1,
      "margin_p10_p50_p90": [
-      -21.2,
-      -13.0,
-      -4.5
+      -23.6,
+      -15.2,
+      -6.6
      ],
-     "basis": "polls+rating",
-     "mu": -12.8,
-     "s_race": 5.85
+     "basis": "rating",
+     "mu": -15.0,
+     "s_race": 6.0
     },
     {
      "race": "us-senate-AK",
@@ -2411,16 +2411,16 @@
      "race": "us-senate-GA",
      "office": "senate",
      "state": "GA",
-     "p_dem": 0.946,
-     "margin_mean": 8.2,
+     "p_dem": 0.93,
+     "margin_mean": 8.3,
      "margin_p10_p50_p90": [
-      1.6,
-      8.2,
-      14.8
+      1.0,
+      8.3,
+      15.5
      ],
      "basis": "polls+rating",
-     "mu": 8.27,
-     "s_race": 4.27
+     "mu": 8.36,
+     "s_race": 4.86
     },
     {
      "race": "us-senate-ID",
@@ -2531,16 +2531,16 @@
      "race": "us-senate-MA",
      "office": "senate",
      "state": "MA",
-     "p_dem": 1.0,
-     "margin_mean": 20.6,
+     "p_dem": 0.998,
+     "margin_mean": 19.3,
      "margin_p10_p50_p90": [
-      13.4,
-      20.6,
-      28.1
+      10.9,
+      19.2,
+      27.8
      ],
      "basis": "polls+rating",
-     "mu": 20.7,
-     "s_race": 4.86
+     "mu": 19.35,
+     "s_race": 5.85
     },
     {
      "race": "us-senate-MI",
@@ -2981,16 +2981,16 @@
      "race": "gov-GA",
      "office": "governor",
      "state": "GA",
-     "p_dem": 0.47,
-     "margin_mean": -0.3,
+     "p_dem": 0.481,
+     "margin_mean": -0.2,
      "margin_p10_p50_p90": [
-      -6.9,
-      -0.4,
-      6.3
+      -7.4,
+      -0.3,
+      7.2
      ],
      "basis": "polls+rating",
-     "mu": -0.27,
-     "s_race": 4.27
+     "mu": -0.12,
+     "s_race": 4.86
     },
     {
      "race": "gov-HI",
@@ -3600,11 +3600,11 @@
      "i": 2
     },
     "seats_up": 35,
-    "p_dem_control_51": 0.718,
+    "p_dem_control_51": 0.715,
     "p_dem_50_tie_vp_r": 0.11,
-    "expected_dem_caucus": 51.82,
+    "expected_dem_caucus": 51.79,
     "dem_caucus_p10_p50_p90": [
-     49,
+     48,
      52,
      55
     ],
@@ -3612,26 +3612,26 @@
      "40": 0.0002,
      "41": 0.0001,
      "42": 0.0003,
-     "43": 0.0009,
-     "44": 0.0027,
+     "43": 0.001,
+     "44": 0.0029,
      "45": 0.0073,
-     "46": 0.0146,
-     "47": 0.0281,
-     "48": 0.0455,
-     "49": 0.072,
-     "50": 0.11,
-     "51": 0.1409,
-     "52": 0.1566,
-     "53": 0.1599,
-     "54": 0.1238,
-     "55": 0.0821,
-     "56": 0.0368,
-     "57": 0.0134,
-     "58": 0.0039,
-     "59": 0.0008,
+     "46": 0.0151,
+     "47": 0.028,
+     "48": 0.0468,
+     "49": 0.0727,
+     "50": 0.1103,
+     "51": 0.1418,
+     "52": 0.1571,
+     "53": 0.1602,
+     "54": 0.1232,
+     "55": 0.0802,
+     "56": 0.0362,
+     "57": 0.0125,
+     "58": 0.0033,
+     "59": 0.0007,
      "60": 0.0001
     },
-    "expected_dem_wins_of_seats_up": 17.82,
+    "expected_dem_wins_of_seats_up": 17.79,
     "tipping_point": [
      {
       "race": "us-senate-TX",
@@ -3639,25 +3639,25 @@
      },
      {
       "race": "us-senate-ME",
-      "share": 0.109
+      "share": 0.108
+     },
+     {
+      "race": "us-senate-IA",
+      "share": 0.101
      },
      {
       "race": "us-senate-KS",
       "share": 0.1
      },
      {
-      "race": "us-senate-IA",
-      "share": 0.1
-     },
-     {
       "race": "us-senate-MI",
-      "share": 0.085
+      "share": 0.084
      }
     ]
    },
    "governors": {
     "races": 36,
-    "expected_dem_wins": 21.16,
+    "expected_dem_wins": 21.17,
     "dem_wins_p10_p50_p90": [
      17,
      21,
@@ -3676,16 +3676,16 @@
      "race": "us-senate-AL",
      "office": "senate",
      "state": "AL",
-     "p_dem": 0.066,
-     "margin_mean": -9.9,
+     "p_dem": 0.036,
+     "margin_mean": -12.1,
      "margin_p10_p50_p90": [
-      -18.2,
-      -10.0,
-      -1.5
+      -20.6,
+      -12.2,
+      -3.6
      ],
-     "basis": "polls+rating",
-     "mu": -12.8,
-     "s_race": 5.85
+     "basis": "rating",
+     "mu": -15.0,
+     "s_race": 6.0
     },
     {
      "race": "us-senate-AK",
@@ -3751,16 +3751,16 @@
      "race": "us-senate-GA",
      "office": "senate",
      "state": "GA",
-     "p_dem": 0.986,
-     "margin_mean": 11.2,
+     "p_dem": 0.978,
+     "margin_mean": 11.3,
      "margin_p10_p50_p90": [
-      4.6,
-      11.2,
-      17.8
+      4.0,
+      11.3,
+      18.5
      ],
      "basis": "polls+rating",
-     "mu": 8.27,
-     "s_race": 4.27
+     "mu": 8.36,
+     "s_race": 4.86
     },
     {
      "race": "us-senate-ID",
@@ -3872,15 +3872,15 @@
      "office": "senate",
      "state": "MA",
      "p_dem": 1.0,
-     "margin_mean": 23.6,
+     "margin_mean": 22.3,
      "margin_p10_p50_p90": [
-      16.4,
-      23.6,
-      31.1
+      13.9,
+      22.2,
+      30.8
      ],
      "basis": "polls+rating",
-     "mu": 20.7,
-     "s_race": 4.86
+     "mu": 19.35,
+     "s_race": 5.85
     },
     {
      "race": "us-senate-MI",
@@ -4321,16 +4321,16 @@
      "race": "gov-GA",
      "office": "governor",
      "state": "GA",
-     "p_dem": 0.694,
-     "margin_mean": 2.7,
+     "p_dem": 0.688,
+     "margin_mean": 2.8,
      "margin_p10_p50_p90": [
-      -3.9,
-      2.6,
-      9.3
+      -4.4,
+      2.7,
+      10.2
      ],
      "basis": "polls+rating",
-     "mu": -0.27,
-     "s_race": 4.27
+     "mu": -0.12,
+     "s_race": 4.86
     },
     {
      "race": "gov-HI",
@@ -4940,9 +4940,9 @@
      "i": 2
     },
     "seats_up": 35,
-    "p_dem_control_51": 0.942,
-    "p_dem_50_tie_vp_r": 0.029,
-    "expected_dem_caucus": 53.99,
+    "p_dem_control_51": 0.941,
+    "p_dem_50_tie_vp_r": 0.03,
+    "expected_dem_caucus": 53.95,
     "dem_caucus_p10_p50_p90": [
      51,
      54,
@@ -4951,24 +4951,24 @@
     "distribution": {
      "45": 0.0008,
      "46": 0.0013,
-     "47": 0.0031,
+     "47": 0.0035,
      "48": 0.0065,
-     "49": 0.017,
-     "50": 0.0295,
-     "51": 0.0677,
-     "52": 0.113,
-     "53": 0.1602,
-     "54": 0.18,
-     "55": 0.1776,
-     "56": 0.123,
-     "57": 0.069,
-     "58": 0.0336,
-     "59": 0.0111,
-     "60": 0.0043,
-     "61": 0.0018,
-     "62": 0.0005
+     "49": 0.0169,
+     "50": 0.0299,
+     "51": 0.0702,
+     "52": 0.1123,
+     "53": 0.1627,
+     "54": 0.1805,
+     "55": 0.179,
+     "56": 0.1212,
+     "57": 0.0684,
+     "58": 0.0307,
+     "59": 0.0109,
+     "60": 0.0034,
+     "61": 0.0015,
+     "62": 0.0003
     },
-    "expected_dem_wins_of_seats_up": 19.99,
+    "expected_dem_wins_of_seats_up": 19.95,
     "tipping_point": [
      {
       "race": "us-senate-TX",
@@ -4976,19 +4976,19 @@
      },
      {
       "race": "us-senate-ME",
-      "share": 0.109
+      "share": 0.108
+     },
+     {
+      "race": "us-senate-IA",
+      "share": 0.101
      },
      {
       "race": "us-senate-KS",
       "share": 0.1
      },
      {
-      "race": "us-senate-IA",
-      "share": 0.1
-     },
-     {
       "race": "us-senate-MI",
-      "share": 0.085
+      "share": 0.084
      }
     ]
    },
@@ -5013,16 +5013,16 @@
      "race": "us-senate-AL",
      "office": "senate",
      "state": "AL",
-     "p_dem": 0.008,
-     "margin_mean": -15.9,
+     "p_dem": 0.003,
+     "margin_mean": -18.1,
      "margin_p10_p50_p90": [
-      -24.2,
-      -16.0,
-      -7.5
+      -26.6,
+      -18.2,
+      -9.6
      ],
-     "basis": "polls+rating",
-     "mu": -12.8,
-     "s_race": 5.85
+     "basis": "rating",
+     "mu": -15.0,
+     "s_race": 6.0
     },
     {
      "race": "us-senate-AK",
@@ -5088,16 +5088,16 @@
      "race": "us-senate-GA",
      "office": "senate",
      "state": "GA",
-     "p_dem": 0.841,
-     "margin_mean": 5.2,
+     "p_dem": 0.824,
+     "margin_mean": 5.3,
      "margin_p10_p50_p90": [
-      -1.4,
-      5.2,
-      11.8
+      -2.0,
+      5.3,
+      12.5
      ],
      "basis": "polls+rating",
-     "mu": 8.27,
-     "s_race": 4.27
+     "mu": 8.36,
+     "s_race": 4.86
     },
     {
      "race": "us-senate-ID",
@@ -5208,16 +5208,16 @@
      "race": "us-senate-MA",
      "office": "senate",
      "state": "MA",
-     "p_dem": 0.999,
-     "margin_mean": 17.6,
+     "p_dem": 0.993,
+     "margin_mean": 16.3,
      "margin_p10_p50_p90": [
-      10.4,
-      17.6,
-      25.1
+      7.9,
+      16.2,
+      24.8
      ],
      "basis": "polls+rating",
-     "mu": 20.7,
-     "s_race": 4.86
+     "mu": 19.35,
+     "s_race": 5.85
     },
     {
      "race": "us-senate-MI",
@@ -5658,16 +5658,16 @@
      "race": "gov-GA",
      "office": "governor",
      "state": "GA",
-     "p_dem": 0.259,
-     "margin_mean": -3.3,
+     "p_dem": 0.289,
+     "margin_mean": -3.2,
      "margin_p10_p50_p90": [
-      -9.9,
-      -3.4,
-      3.3
+      -10.4,
+      -3.3,
+      4.2
      ],
      "basis": "polls+rating",
-     "mu": -0.27,
-     "s_race": 4.27
+     "mu": -0.12,
+     "s_race": 4.86
     },
     {
      "race": "gov-HI",
@@ -6277,9 +6277,9 @@
      "i": 2
     },
     "seats_up": 35,
-    "p_dem_control_51": 0.346,
-    "p_dem_50_tie_vp_r": 0.138,
-    "expected_dem_caucus": 49.29,
+    "p_dem_control_51": 0.343,
+    "p_dem_50_tie_vp_r": 0.137,
+    "expected_dem_caucus": 49.26,
     "dem_caucus_p10_p50_p90": [
      46,
      49,
@@ -6289,26 +6289,26 @@
      "39": 0.0003,
      "40": 0.0006,
      "41": 0.0029,
-     "42": 0.0053,
-     "43": 0.0127,
-     "44": 0.0267,
-     "45": 0.044,
-     "46": 0.0702,
-     "47": 0.0961,
-     "48": 0.1251,
-     "49": 0.1323,
-     "50": 0.1382,
-     "51": 0.1213,
-     "52": 0.0974,
-     "53": 0.0665,
-     "54": 0.0403,
-     "55": 0.0135,
-     "56": 0.0051,
-     "57": 0.001,
+     "42": 0.0057,
+     "43": 0.0124,
+     "44": 0.0269,
+     "45": 0.0448,
+     "46": 0.0719,
+     "47": 0.0967,
+     "48": 0.1255,
+     "49": 0.1329,
+     "50": 0.1368,
+     "51": 0.1209,
+     "52": 0.0977,
+     "53": 0.0655,
+     "54": 0.0387,
+     "55": 0.0133,
+     "56": 0.0052,
+     "57": 0.0008,
      "58": 0.0004,
      "59": 0.0001
     },
-    "expected_dem_wins_of_seats_up": 15.29,
+    "expected_dem_wins_of_seats_up": 15.26,
     "tipping_point": [
      {
       "race": "us-senate-TX",
@@ -6316,27 +6316,27 @@
      },
      {
       "race": "us-senate-ME",
-      "share": 0.109
+      "share": 0.108
+     },
+     {
+      "race": "us-senate-IA",
+      "share": 0.101
      },
      {
       "race": "us-senate-KS",
       "share": 0.1
      },
      {
-      "race": "us-senate-IA",
-      "share": 0.1
-     },
-     {
       "race": "us-senate-MI",
-      "share": 0.085
+      "share": 0.084
      }
     ]
    },
    "governors": {
     "races": 36,
-    "expected_dem_wins": 18.36,
+    "expected_dem_wins": 18.39,
     "dem_wins_p10_p50_p90": [
-     14,
+     15,
      18,
      22
     ]
@@ -6353,16 +6353,16 @@
      "race": "us-senate-AL",
      "office": "senate",
      "state": "AL",
-     "p_dem": 0.024,
-     "margin_mean": -13.1,
+     "p_dem": 0.011,
+     "margin_mean": -15.3,
      "margin_p10_p50_p90": [
-      -21.4,
-      -13.1,
-      -4.7
+      -23.7,
+      -15.3,
+      -6.7
      ],
-     "basis": "polls+rating",
-     "mu": -12.8,
-     "s_race": 5.85
+     "basis": "rating",
+     "mu": -15.0,
+     "s_race": 6.0
     },
     {
      "race": "us-senate-AK",
@@ -6428,16 +6428,16 @@
      "race": "us-senate-GA",
      "office": "senate",
      "state": "GA",
-     "p_dem": 0.943,
+     "p_dem": 0.927,
      "margin_mean": 8.1,
      "margin_p10_p50_p90": [
-      1.4,
-      8.0,
-      14.7
+      0.9,
+      8.1,
+      15.4
      ],
      "basis": "polls+rating",
-     "mu": 8.27,
-     "s_race": 4.27
+     "mu": 8.36,
+     "s_race": 4.86
     },
     {
      "race": "us-senate-ID",
@@ -6548,16 +6548,16 @@
      "race": "us-senate-MA",
      "office": "senate",
      "state": "MA",
-     "p_dem": 1.0,
-     "margin_mean": 20.5,
+     "p_dem": 0.998,
+     "margin_mean": 19.1,
      "margin_p10_p50_p90": [
-      13.2,
-      20.4,
-      27.9
+      10.8,
+      19.1,
+      27.6
      ],
      "basis": "polls+rating",
-     "mu": 20.7,
-     "s_race": 4.86
+     "mu": 19.35,
+     "s_race": 5.85
     },
     {
      "race": "us-senate-MI",
@@ -6998,16 +6998,16 @@
      "race": "gov-GA",
      "office": "governor",
      "state": "GA",
-     "p_dem": 0.458,
-     "margin_mean": -0.5,
+     "p_dem": 0.47,
+     "margin_mean": -0.3,
      "margin_p10_p50_p90": [
-      -7.0,
-      -0.6,
-      6.2
+      -7.5,
+      -0.4,
+      7.0
      ],
      "basis": "polls+rating",
-     "mu": -0.27,
-     "s_race": 4.27
+     "mu": -0.12,
+     "s_race": 4.86
     },
     {
      "race": "gov-HI",
@@ -7617,9 +7617,9 @@
      "i": 2
     },
     "seats_up": 35,
-    "p_dem_control_51": 0.7,
+    "p_dem_control_51": 0.697,
     "p_dem_50_tie_vp_r": 0.116,
-    "expected_dem_caucus": 51.71,
+    "expected_dem_caucus": 51.68,
     "dem_caucus_p10_p50_p90": [
      48,
      52,
@@ -7629,26 +7629,26 @@
      "40": 0.0002,
      "41": 0.0001,
      "42": 0.0005,
-     "43": 0.0009,
-     "44": 0.0033,
+     "43": 0.001,
+     "44": 0.0034,
      "45": 0.008,
-     "46": 0.0154,
-     "47": 0.0303,
-     "48": 0.0502,
-     "49": 0.0753,
-     "50": 0.1156,
-     "51": 0.1392,
-     "52": 0.1594,
-     "53": 0.156,
-     "54": 0.1192,
-     "55": 0.075,
-     "56": 0.0349,
-     "57": 0.0122,
-     "58": 0.0035,
-     "59": 0.0007,
+     "46": 0.0164,
+     "47": 0.0299,
+     "48": 0.0514,
+     "49": 0.0763,
+     "50": 0.116,
+     "51": 0.1396,
+     "52": 0.159,
+     "53": 0.1572,
+     "54": 0.1186,
+     "55": 0.073,
+     "56": 0.0345,
+     "57": 0.0111,
+     "58": 0.0031,
+     "59": 0.0006,
      "60": 0.0001
     },
-    "expected_dem_wins_of_seats_up": 17.71,
+    "expected_dem_wins_of_seats_up": 17.68,
     "tipping_point": [
      {
       "race": "us-senate-TX",
@@ -7656,25 +7656,25 @@
      },
      {
       "race": "us-senate-ME",
-      "share": 0.109
+      "share": 0.108
+     },
+     {
+      "race": "us-senate-IA",
+      "share": 0.101
      },
      {
       "race": "us-senate-KS",
       "share": 0.1
      },
      {
-      "race": "us-senate-IA",
-      "share": 0.1
-     },
-     {
       "race": "us-senate-MI",
-      "share": 0.085
+      "share": 0.084
      }
     ]
    },
    "governors": {
     "races": 36,
-    "expected_dem_wins": 21.01,
+    "expected_dem_wins": 21.02,
     "dem_wins_p10_p50_p90": [
      17,
      21,
@@ -7693,16 +7693,16 @@
      "race": "us-senate-AL",
      "office": "senate",
      "state": "AL",
-     "p_dem": 0.015,
-     "margin_mean": -14.2,
+     "p_dem": 0.008,
+     "margin_mean": -16.5,
      "margin_p10_p50_p90": [
-      -22.6,
-      -14.3,
-      -5.9
+      -24.9,
+      -16.5,
+      -7.9
      ],
-     "basis": "polls+rating",
-     "mu": -12.8,
-     "s_race": 5.85
+     "basis": "rating",
+     "mu": -15.0,
+     "s_race": 6.0
     },
     {
      "race": "us-senate-AK",
@@ -7768,16 +7768,16 @@
      "race": "us-senate-GA",
      "office": "senate",
      "state": "GA",
-     "p_dem": 0.909,
-     "margin_mean": 6.9,
+     "p_dem": 0.89,
+     "margin_mean": 7.0,
      "margin_p10_p50_p90": [
-      0.2,
-      6.9,
-      13.5
+      -0.3,
+      7.0,
+      14.2
      ],
      "basis": "polls+rating",
-     "mu": 8.27,
-     "s_race": 4.27
+     "mu": 8.36,
+     "s_race": 4.86
     },
     {
      "race": "us-senate-ID",
@@ -7888,16 +7888,16 @@
      "race": "us-senate-MA",
      "office": "senate",
      "state": "MA",
-     "p_dem": 1.0,
-     "margin_mean": 19.3,
+     "p_dem": 0.996,
+     "margin_mean": 17.9,
      "margin_p10_p50_p90": [
-      12.1,
-      19.2,
-      26.7
+      9.6,
+      17.9,
+      26.5
      ],
      "basis": "polls+rating",
-     "mu": 20.7,
-     "s_race": 4.86
+     "mu": 19.35,
+     "s_race": 5.85
     },
     {
      "race": "us-senate-MI",
@@ -8338,16 +8338,16 @@
      "race": "gov-GA",
      "office": "governor",
      "state": "GA",
-     "p_dem": 0.373,
-     "margin_mean": -1.6,
+     "p_dem": 0.394,
+     "margin_mean": -1.5,
      "margin_p10_p50_p90": [
-      -8.2,
-      -1.7,
-      5.0
+      -8.7,
+      -1.6,
+      5.8
      ],
      "basis": "polls+rating",
-     "mu": -0.27,
-     "s_race": 4.27
+     "mu": -0.12,
+     "s_race": 4.86
     },
     {
      "race": "gov-HI",
@@ -8957,37 +8957,37 @@
      "i": 2
     },
     "seats_up": 35,
-    "p_dem_control_51": 0.552,
+    "p_dem_control_51": 0.548,
     "p_dem_50_tie_vp_r": 0.14,
-    "expected_dem_caucus": 50.74,
+    "expected_dem_caucus": 50.71,
     "dem_caucus_p10_p50_p90": [
      47,
      51,
      54
     ],
     "distribution": {
-     "40": 0.0003,
-     "41": 0.0005,
+     "40": 0.0002,
+     "41": 0.0006,
      "42": 0.0014,
      "43": 0.0029,
-     "44": 0.0083,
-     "45": 0.0185,
-     "46": 0.0326,
-     "47": 0.052,
-     "48": 0.08,
-     "49": 0.1116,
-     "50": 0.1402,
-     "51": 0.1459,
-     "52": 0.1373,
-     "53": 0.1175,
-     "54": 0.0838,
-     "55": 0.045,
-     "56": 0.0161,
-     "57": 0.0042,
-     "58": 0.0016,
+     "44": 0.0086,
+     "45": 0.0191,
+     "46": 0.0327,
+     "47": 0.053,
+     "48": 0.082,
+     "49": 0.1115,
+     "50": 0.1395,
+     "51": 0.1467,
+     "52": 0.1364,
+     "53": 0.1174,
+     "54": 0.0836,
+     "55": 0.0435,
+     "56": 0.0151,
+     "57": 0.0041,
+     "58": 0.0014,
      "59": 0.0003
     },
-    "expected_dem_wins_of_seats_up": 16.74,
+    "expected_dem_wins_of_seats_up": 16.71,
     "tipping_point": [
      {
       "race": "us-senate-TX",
@@ -8995,25 +8995,25 @@
      },
      {
       "race": "us-senate-ME",
-      "share": 0.109
+      "share": 0.108
+     },
+     {
+      "race": "us-senate-IA",
+      "share": 0.101
      },
      {
       "race": "us-senate-KS",
       "share": 0.1
      },
      {
-      "race": "us-senate-IA",
-      "share": 0.1
-     },
-     {
       "race": "us-senate-MI",
-      "share": 0.085
+      "share": 0.084
      }
     ]
    },
    "governors": {
     "races": 36,
-    "expected_dem_wins": 19.93,
+    "expected_dem_wins": 19.95,
     "dem_wins_p10_p50_p90": [
      16,
      20,
@@ -9028,7 +9028,7 @@
  },
  "what_has_to_be_true": {
   "target": "Democratic caucus of 51 (the Vice President is Republican, so 50 is not control)",
-  "shift_needed": -1.73,
+  "shift_needed": -1.7,
   "p_at_shift": 0.5
  },
  "early_vote_context": {
