@@ -1,6 +1,6 @@
 {
  "_layer": "scenarios",
- "built_at": "2026-12-21T19:48:54Z",
+ "built_at": "2026-12-22T02:07:09Z",
  "disclaimer": "Scenarios layer: model estimates built from the polls and ratings layers. Not a call, not a result, never written to results or calls.",
  "n_sims": 10000,
  "seed": 20261103,
@@ -243,11 +243,11 @@
    "state": "IA",
    "region": "Midwest",
    "holder_party": "R",
-   "mu": -0.43,
-   "s_race": 3.88,
+   "mu": -0.2,
+   "s_race": 4.27,
    "basis": "polls+rating",
-   "poll_margin": -0.6,
-   "n_polls": 5,
+   "poll_margin": -0.3,
+   "n_polls": 4,
    "rating_label": "Toss-up",
    "rating_rater": "Cook Political Report",
    "rating_date": "2026-10-20",
@@ -411,11 +411,11 @@
    "state": "MI",
    "region": "Midwest",
    "holder_party": "D",
-   "mu": 4.96,
-   "s_race": 3.2,
+   "mu": 5.25,
+   "s_race": 3.59,
    "basis": "polls+rating",
-   "poll_margin": 6.2,
-   "n_polls": 8,
+   "poll_margin": 7.0,
+   "n_polls": 6,
    "rating_label": "Toss-up",
    "rating_rater": "Cook Political Report",
    "rating_date": "2026-10-20",
@@ -1475,11 +1475,11 @@
    "state": "MI",
    "region": "Midwest",
    "holder_party": "D",
-   "mu": 7.34,
-   "s_race": 3.38,
+   "mu": 7.38,
+   "s_race": 3.59,
    "basis": "polls+rating",
-   "poll_margin": 8.3,
-   "n_polls": 7,
+   "poll_margin": 8.5,
+   "n_polls": 6,
    "rating_label": "Lean D",
    "rating_rater": "Cook Political Report",
    "rating_date": "2026-10-27",
@@ -2322,7 +2322,7 @@
   }
  ],
  "excluded": [],
- "inputs_hash": "f195ef664226",
+ "inputs_hash": "2f31fd63d72d",
  "house_baselines": {
   "districts_with_2024_on_2026_lines_baseline": 0,
   "districts_with_public_rating": 13,
@@ -2456,16 +2456,16 @@
      "race": "us-senate-IA",
      "office": "senate",
      "state": "IA",
-     "p_dem": 0.472,
-     "margin_mean": -0.4,
+     "p_dem": 0.492,
+     "margin_mean": -0.1,
      "margin_p10_p50_p90": [
-      -6.7,
-      -0.4,
-      5.8
+      -6.8,
+      -0.1,
+      6.5
      ],
      "basis": "polls+rating",
-     "mu": -0.43,
-     "s_race": 3.88
+     "mu": -0.2,
+     "s_race": 4.27
     },
     {
      "race": "us-senate-KS",
@@ -2546,16 +2546,16 @@
      "race": "us-senate-MI",
      "office": "senate",
      "state": "MI",
-     "p_dem": 0.874,
-     "margin_mean": 5.0,
+     "p_dem": 0.87,
+     "margin_mean": 5.3,
      "margin_p10_p50_p90": [
-      -0.6,
-      5.0,
-      10.5
+      -0.7,
+      5.3,
+      11.2
      ],
      "basis": "polls+rating",
-     "mu": 4.96,
-     "s_race": 3.2
+     "mu": 5.25,
+     "s_race": 3.59
     },
     {
      "race": "us-senate-MN",
@@ -3116,16 +3116,16 @@
      "race": "gov-MI",
      "office": "governor",
      "state": "MI",
-     "p_dem": 0.953,
+     "p_dem": 0.949,
      "margin_mean": 7.4,
      "margin_p10_p50_p90": [
-      1.7,
-      7.3,
-      13.0
+      1.5,
+      7.4,
+      13.3
      ],
      "basis": "polls+rating",
-     "mu": 7.34,
-     "s_race": 3.38
+     "mu": 7.38,
+     "s_race": 3.59
     },
     {
      "race": "gov-MN",
@@ -3600,9 +3600,9 @@
      "i": 2
     },
     "seats_up": 35,
-    "p_dem_control_51": 0.699,
-    "p_dem_50_tie_vp_r": 0.11,
-    "expected_dem_caucus": 51.69,
+    "p_dem_control_51": 0.701,
+    "p_dem_50_tie_vp_r": 0.111,
+    "expected_dem_caucus": 51.7,
     "dem_caucus_p10_p50_p90": [
      48,
      52,
@@ -3613,51 +3613,51 @@
      "41": 0.0001,
      "42": 0.0005,
      "43": 0.0009,
-     "44": 0.0035,
-     "45": 0.009,
-     "46": 0.0166,
-     "47": 0.0303,
-     "48": 0.0505,
-     "49": 0.0794,
-     "50": 0.1097,
-     "51": 0.1418,
-     "52": 0.1569,
-     "53": 0.1559,
-     "54": 0.1186,
-     "55": 0.0739,
-     "56": 0.0353,
-     "57": 0.0128,
+     "44": 0.0033,
+     "45": 0.0088,
+     "46": 0.0162,
+     "47": 0.0298,
+     "48": 0.05,
+     "49": 0.0778,
+     "50": 0.111,
+     "51": 0.1415,
+     "52": 0.1568,
+     "53": 0.1578,
+     "54": 0.1188,
+     "55": 0.0742,
+     "56": 0.0355,
+     "57": 0.0127,
      "58": 0.0031,
      "59": 0.0009,
      "60": 0.0001
     },
-    "expected_dem_wins_of_seats_up": 17.69,
+    "expected_dem_wins_of_seats_up": 17.7,
     "tipping_point": [
      {
       "race": "us-senate-TX",
-      "share": 0.117
-     },
-     {
-      "race": "us-senate-IA",
-      "share": 0.099
+      "share": 0.116
      },
      {
       "race": "us-senate-KS",
-      "share": 0.097
+      "share": 0.098
      },
      {
       "race": "us-senate-ME",
-      "share": 0.096
+      "share": 0.098
+     },
+     {
+      "race": "us-senate-IA",
+      "share": 0.095
      },
      {
       "race": "us-senate-MN",
-      "share": 0.078
+      "share": 0.079
      }
     ]
    },
    "governors": {
     "races": 36,
-    "expected_dem_wins": 21.21,
+    "expected_dem_wins": 21.2,
     "dem_wins_p10_p50_p90": [
      17,
      21,
@@ -3796,16 +3796,16 @@
      "race": "us-senate-IA",
      "office": "senate",
      "state": "IA",
-     "p_dem": 0.708,
-     "margin_mean": 2.6,
+     "p_dem": 0.714,
+     "margin_mean": 2.9,
      "margin_p10_p50_p90": [
-      -3.7,
-      2.6,
-      8.8
+      -3.8,
+      2.9,
+      9.5
      ],
      "basis": "polls+rating",
-     "mu": -0.43,
-     "s_race": 3.88
+     "mu": -0.2,
+     "s_race": 4.27
     },
     {
      "race": "us-senate-KS",
@@ -3886,16 +3886,16 @@
      "race": "us-senate-MI",
      "office": "senate",
      "state": "MI",
-     "p_dem": 0.966,
-     "margin_mean": 8.0,
+     "p_dem": 0.962,
+     "margin_mean": 8.3,
      "margin_p10_p50_p90": [
-      2.4,
-      8.0,
-      13.5
+      2.3,
+      8.3,
+      14.2
      ],
      "basis": "polls+rating",
-     "mu": 4.96,
-     "s_race": 3.2
+     "mu": 5.25,
+     "s_race": 3.59
     },
     {
      "race": "us-senate-MN",
@@ -4456,16 +4456,16 @@
      "race": "gov-MI",
      "office": "governor",
      "state": "MI",
-     "p_dem": 0.989,
+     "p_dem": 0.987,
      "margin_mean": 10.4,
      "margin_p10_p50_p90": [
-      4.7,
-      10.3,
-      16.0
+      4.5,
+      10.4,
+      16.3
      ],
      "basis": "polls+rating",
-     "mu": 7.34,
-     "s_race": 3.38
+     "mu": 7.38,
+     "s_race": 3.59
     },
     {
      "race": "gov-MN",
@@ -4940,8 +4940,8 @@
      "i": 2
     },
     "seats_up": 35,
-    "p_dem_control_51": 0.933,
-    "p_dem_50_tie_vp_r": 0.035,
+    "p_dem_control_51": 0.935,
+    "p_dem_50_tie_vp_r": 0.034,
     "expected_dem_caucus": 53.89,
     "dem_caucus_p10_p50_p90": [
      51,
@@ -4951,20 +4951,20 @@
     "distribution": {
      "45": 0.001,
      "46": 0.0015,
-     "47": 0.0037,
-     "48": 0.0074,
-     "49": 0.0181,
-     "50": 0.0351,
-     "51": 0.075,
-     "52": 0.1157,
-     "53": 0.1591,
-     "54": 0.177,
-     "55": 0.1722,
-     "56": 0.1189,
-     "57": 0.0679,
-     "58": 0.0303,
-     "59": 0.0117,
-     "60": 0.0034,
+     "47": 0.0036,
+     "48": 0.0075,
+     "49": 0.0175,
+     "50": 0.0343,
+     "51": 0.0749,
+     "52": 0.1155,
+     "53": 0.1606,
+     "54": 0.1781,
+     "55": 0.1727,
+     "56": 0.118,
+     "57": 0.0677,
+     "58": 0.03,
+     "59": 0.0118,
+     "60": 0.0033,
      "61": 0.0017,
      "62": 0.0003
     },
@@ -4972,23 +4972,23 @@
     "tipping_point": [
      {
       "race": "us-senate-TX",
-      "share": 0.117
-     },
-     {
-      "race": "us-senate-IA",
-      "share": 0.099
+      "share": 0.116
      },
      {
       "race": "us-senate-KS",
-      "share": 0.097
+      "share": 0.098
      },
      {
       "race": "us-senate-ME",
-      "share": 0.096
+      "share": 0.098
+     },
+     {
+      "race": "us-senate-IA",
+      "share": 0.095
      },
      {
       "race": "us-senate-MN",
-      "share": 0.078
+      "share": 0.079
      }
     ]
    },
@@ -5133,16 +5133,16 @@
      "race": "us-senate-IA",
      "office": "senate",
      "state": "IA",
-     "p_dem": 0.245,
-     "margin_mean": -3.4,
+     "p_dem": 0.273,
+     "margin_mean": -3.1,
      "margin_p10_p50_p90": [
-      -9.7,
-      -3.4,
-      2.8
+      -9.8,
+      -3.1,
+      3.5
      ],
      "basis": "polls+rating",
-     "mu": -0.43,
-     "s_race": 3.88
+     "mu": -0.2,
+     "s_race": 4.27
     },
     {
      "race": "us-senate-KS",
@@ -5223,16 +5223,16 @@
      "race": "us-senate-MI",
      "office": "senate",
      "state": "MI",
-     "p_dem": 0.679,
-     "margin_mean": 2.0,
+     "p_dem": 0.69,
+     "margin_mean": 2.3,
      "margin_p10_p50_p90": [
-      -3.6,
-      2.0,
-      7.5
+      -3.7,
+      2.3,
+      8.2
      ],
      "basis": "polls+rating",
-     "mu": 4.96,
-     "s_race": 3.2
+     "mu": 5.25,
+     "s_race": 3.59
     },
     {
      "race": "us-senate-MN",
@@ -5793,16 +5793,16 @@
      "race": "gov-MI",
      "office": "governor",
      "state": "MI",
-     "p_dem": 0.839,
+     "p_dem": 0.833,
      "margin_mean": 4.4,
      "margin_p10_p50_p90": [
-      -1.3,
-      4.3,
-      10.0
+      -1.5,
+      4.4,
+      10.3
      ],
      "basis": "polls+rating",
-     "mu": 7.34,
-     "s_race": 3.38
+     "mu": 7.38,
+     "s_race": 3.59
     },
     {
      "race": "gov-MN",
@@ -6277,58 +6277,58 @@
      "i": 2
     },
     "seats_up": 35,
-    "p_dem_control_51": 0.325,
-    "p_dem_50_tie_vp_r": 0.136,
-    "expected_dem_caucus": 49.13,
+    "p_dem_control_51": 0.329,
+    "p_dem_50_tie_vp_r": 0.137,
+    "expected_dem_caucus": 49.17,
     "dem_caucus_p10_p50_p90": [
-     45,
+     46,
      49,
      53
     ],
     "distribution": {
-     "39": 0.0003,
-     "40": 0.0012,
-     "41": 0.0026,
-     "42": 0.0078,
+     "39": 0.0002,
+     "40": 0.0013,
+     "41": 0.0025,
+     "42": 0.0074,
      "43": 0.0145,
-     "44": 0.0282,
-     "45": 0.0455,
-     "46": 0.0803,
-     "47": 0.1002,
-     "48": 0.127,
-     "49": 0.1311,
-     "50": 0.1363,
-     "51": 0.1167,
-     "52": 0.0907,
-     "53": 0.0624,
-     "54": 0.0365,
-     "55": 0.0123,
+     "44": 0.0267,
+     "45": 0.0444,
+     "46": 0.0776,
+     "47": 0.1,
+     "48": 0.1264,
+     "49": 0.1326,
+     "50": 0.137,
+     "51": 0.1187,
+     "52": 0.092,
+     "53": 0.063,
+     "54": 0.0368,
+     "55": 0.0125,
      "56": 0.0051,
      "57": 0.0008,
      "58": 0.0004,
      "59": 0.0001
     },
-    "expected_dem_wins_of_seats_up": 15.13,
+    "expected_dem_wins_of_seats_up": 15.17,
     "tipping_point": [
      {
       "race": "us-senate-TX",
-      "share": 0.117
-     },
-     {
-      "race": "us-senate-IA",
-      "share": 0.099
+      "share": 0.116
      },
      {
       "race": "us-senate-KS",
-      "share": 0.097
+      "share": 0.098
      },
      {
       "race": "us-senate-ME",
-      "share": 0.096
+      "share": 0.098
+     },
+     {
+      "race": "us-senate-IA",
+      "share": 0.095
      },
      {
       "race": "us-senate-MN",
-      "share": 0.078
+      "share": 0.079
      }
     ]
    },
@@ -6473,16 +6473,16 @@
      "race": "us-senate-IA",
      "office": "senate",
      "state": "IA",
-     "p_dem": 0.458,
-     "margin_mean": -0.5,
+     "p_dem": 0.479,
+     "margin_mean": -0.3,
      "margin_p10_p50_p90": [
-      -6.8,
-      -0.5,
-      5.7
+      -7.0,
+      -0.3,
+      6.3
      ],
      "basis": "polls+rating",
-     "mu": -0.43,
-     "s_race": 3.88
+     "mu": -0.2,
+     "s_race": 4.27
     },
     {
      "race": "us-senate-KS",
@@ -6563,16 +6563,16 @@
      "race": "us-senate-MI",
      "office": "senate",
      "state": "MI",
-     "p_dem": 0.866,
-     "margin_mean": 4.8,
+     "p_dem": 0.865,
+     "margin_mean": 5.1,
      "margin_p10_p50_p90": [
-      -0.8,
-      4.9,
-      10.3
+      -0.9,
+      5.2,
+      11.0
      ],
      "basis": "polls+rating",
-     "mu": 4.96,
-     "s_race": 3.2
+     "mu": 5.25,
+     "s_race": 3.59
     },
     {
      "race": "us-senate-MN",
@@ -7133,16 +7133,16 @@
      "race": "gov-MI",
      "office": "governor",
      "state": "MI",
-     "p_dem": 0.949,
+     "p_dem": 0.945,
      "margin_mean": 7.2,
      "margin_p10_p50_p90": [
-      1.5,
+      1.3,
       7.2,
-      12.9
+      13.1
      ],
      "basis": "polls+rating",
-     "mu": 7.34,
-     "s_race": 3.38
+     "mu": 7.38,
+     "s_race": 3.59
     },
     {
      "race": "gov-MN",
@@ -7617,9 +7617,9 @@
      "i": 2
     },
     "seats_up": 35,
-    "p_dem_control_51": 0.679,
-    "p_dem_50_tie_vp_r": 0.117,
-    "expected_dem_caucus": 51.56,
+    "p_dem_control_51": 0.683,
+    "p_dem_50_tie_vp_r": 0.116,
+    "expected_dem_caucus": 51.58,
     "dem_caucus_p10_p50_p90": [
      48,
      52,
@@ -7630,45 +7630,45 @@
      "41": 0.0001,
      "42": 0.0008,
      "43": 0.0006,
-     "44": 0.0041,
-     "45": 0.0096,
-     "46": 0.0187,
-     "47": 0.0325,
-     "48": 0.0555,
-     "49": 0.0814,
-     "50": 0.1174,
-     "51": 0.1404,
-     "52": 0.1577,
-     "53": 0.1521,
-     "54": 0.1115,
-     "55": 0.0685,
-     "56": 0.0337,
+     "44": 0.0039,
+     "45": 0.0094,
+     "46": 0.0178,
+     "47": 0.0322,
+     "48": 0.0542,
+     "49": 0.0817,
+     "50": 0.1164,
+     "51": 0.1413,
+     "52": 0.1567,
+     "53": 0.1548,
+     "54": 0.1124,
+     "55": 0.0688,
+     "56": 0.0335,
      "57": 0.0113,
      "58": 0.0031,
      "59": 0.0007,
      "60": 0.0001
     },
-    "expected_dem_wins_of_seats_up": 17.56,
+    "expected_dem_wins_of_seats_up": 17.58,
     "tipping_point": [
      {
       "race": "us-senate-TX",
-      "share": 0.117
-     },
-     {
-      "race": "us-senate-IA",
-      "share": 0.099
+      "share": 0.116
      },
      {
       "race": "us-senate-KS",
-      "share": 0.097
+      "share": 0.098
      },
      {
       "race": "us-senate-ME",
-      "share": 0.096
+      "share": 0.098
+     },
+     {
+      "race": "us-senate-IA",
+      "share": 0.095
      },
      {
       "race": "us-senate-MN",
-      "share": 0.078
+      "share": 0.079
      }
     ]
    },
@@ -7813,16 +7813,16 @@
      "race": "us-senate-IA",
      "office": "senate",
      "state": "IA",
-     "p_dem": 0.366,
-     "margin_mean": -1.7,
+     "p_dem": 0.394,
+     "margin_mean": -1.5,
      "margin_p10_p50_p90": [
-      -8.0,
-      -1.7,
-      4.5
+      -8.2,
+      -1.4,
+      5.2
      ],
      "basis": "polls+rating",
-     "mu": -0.43,
-     "s_race": 3.88
+     "mu": -0.2,
+     "s_race": 4.27
     },
     {
      "race": "us-senate-KS",
@@ -7903,16 +7903,16 @@
      "race": "us-senate-MI",
      "office": "senate",
      "state": "MI",
-     "p_dem": 0.799,
-     "margin_mean": 3.7,
+     "p_dem": 0.8,
+     "margin_mean": 3.9,
      "margin_p10_p50_p90": [
-      -2.0,
-      3.7,
-      9.2
+      -2.1,
+      4.0,
+      9.8
      ],
      "basis": "polls+rating",
-     "mu": 4.96,
-     "s_race": 3.2
+     "mu": 5.25,
+     "s_race": 3.59
     },
     {
      "race": "us-senate-MN",
@@ -8473,16 +8473,16 @@
      "race": "gov-MI",
      "office": "governor",
      "state": "MI",
-     "p_dem": 0.915,
-     "margin_mean": 6.0,
+     "p_dem": 0.909,
+     "margin_mean": 6.1,
      "margin_p10_p50_p90": [
-      0.3,
+      0.2,
       6.0,
-      11.7
+      12.0
      ],
      "basis": "polls+rating",
-     "mu": 7.34,
-     "s_race": 3.38
+     "mu": 7.38,
+     "s_race": 3.59
     },
     {
      "race": "gov-MN",
@@ -8957,9 +8957,9 @@
      "i": 2
     },
     "seats_up": 35,
-    "p_dem_control_51": 0.534,
-    "p_dem_50_tie_vp_r": 0.135,
-    "expected_dem_caucus": 50.59,
+    "p_dem_control_51": 0.538,
+    "p_dem_50_tie_vp_r": 0.137,
+    "expected_dem_caucus": 50.62,
     "dem_caucus_p10_p50_p90": [
      47,
      51,
@@ -8967,53 +8967,53 @@
     ],
     "distribution": {
      "40": 0.0003,
-     "41": 0.0006,
-     "42": 0.0017,
+     "41": 0.0005,
+     "42": 0.0016,
      "43": 0.0039,
-     "44": 0.0103,
-     "45": 0.0216,
-     "46": 0.0332,
-     "47": 0.0582,
-     "48": 0.0862,
-     "49": 0.115,
-     "50": 0.1351,
-     "51": 0.148,
-     "52": 0.1348,
-     "53": 0.112,
-     "54": 0.0761,
-     "55": 0.0432,
+     "44": 0.01,
+     "45": 0.0204,
+     "46": 0.0329,
+     "47": 0.056,
+     "48": 0.0863,
+     "49": 0.113,
+     "50": 0.137,
+     "51": 0.1473,
+     "52": 0.1383,
+     "53": 0.1124,
+     "54": 0.0776,
+     "55": 0.0428,
      "56": 0.0141,
-     "57": 0.0039,
+     "57": 0.0038,
      "58": 0.0014,
      "59": 0.0004
     },
-    "expected_dem_wins_of_seats_up": 16.59,
+    "expected_dem_wins_of_seats_up": 16.62,
     "tipping_point": [
      {
       "race": "us-senate-TX",
-      "share": 0.117
-     },
-     {
-      "race": "us-senate-IA",
-      "share": 0.099
+      "share": 0.116
      },
      {
       "race": "us-senate-KS",
-      "share": 0.097
+      "share": 0.098
      },
      {
       "race": "us-senate-ME",
-      "share": 0.096
+      "share": 0.098
+     },
+     {
+      "race": "us-senate-IA",
+      "share": 0.095
      },
      {
       "race": "us-senate-MN",
-      "share": 0.078
+      "share": 0.079
      }
     ]
    },
    "governors": {
     "races": 36,
-    "expected_dem_wins": 20.01,
+    "expected_dem_wins": 20.0,
     "dem_wins_p10_p50_p90": [
      16,
      20,
@@ -9028,7 +9028,7 @@
  },
  "what_has_to_be_true": {
   "target": "Democratic caucus of 51 (the Vice President is Republican, so 50 is not control)",
-  "shift_needed": -1.61,
+  "shift_needed": -1.63,
   "p_at_shift": 0.5
  },
  "early_vote_context": {
