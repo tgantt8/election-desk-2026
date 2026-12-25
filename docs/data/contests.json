@@ -75,7 +75,7 @@
     "note": "expected 2026 wins, polls-as-is preset"
    },
    "house": null,
-   "built_at": "2026-12-24T21:31:52Z"
+   "built_at": "2026-12-25T01:48:37Z"
   }
  },
  "senate_2026": [
@@ -790,10 +790,10 @@
     "date": "2026-10-20",
     "url": "https://www.cookpolitical.com/ratings/senate-race-ratings"
    },
-   "sim_p_dem": 0.782,
+   "sim_p_dem": 0.78,
    "sim_basis": "polls+rating",
-   "poll_margin": 5.3,
-   "poll_n": 5
+   "poll_margin": 6.0,
+   "poll_n": 4
   },
   {
    "id": "us-senate-MA",
@@ -1364,10 +1364,10 @@
     "date": "2026-10-20",
     "url": "https://www.cookpolitical.com/ratings/senate-race-ratings"
    },
-   "sim_p_dem": 0.961,
+   "sim_p_dem": 0.941,
    "sim_basis": "polls+rating",
-   "poll_margin": 11.6,
-   "poll_n": 3
+   "poll_margin": 12.4,
+   "poll_n": 2
   },
   {
    "id": "us-senate-OK",
@@ -1599,10 +1599,9 @@
     "date": "2026-10-20",
     "url": "https://www.cookpolitical.com/ratings/senate-race-ratings"
    },
-   "sim_p_dem": 0.385,
-   "sim_basis": "polls+rating",
-   "poll_margin": 0.3,
-   "poll_n": 2
+   "sim_p_dem": 0.267,
+   "sim_basis": "rating",
+   "poll_margin": null
   },
   {
    "id": "us-senate-SD",
@@ -1798,10 +1797,10 @@
     "date": "2026-10-20",
     "url": "https://www.cookpolitical.com/ratings/senate-race-ratings"
    },
-   "sim_p_dem": 0.713,
+   "sim_p_dem": 0.714,
    "sim_basis": "polls+rating",
-   "poll_margin": 3.5,
-   "poll_n": 6
+   "poll_margin": 3.9,
+   "poll_n": 5
   },
   {
    "id": "us-senate-VA",
@@ -2177,10 +2176,9 @@
     "date": "2026-10-27",
     "url": "https://www.cookpolitical.com/ratings/governor-race-ratings"
    },
-   "sim_p_dem": 0.806,
-   "sim_basis": "polls+rating",
-   "poll_margin": 7.4,
-   "poll_n": 2
+   "sim_p_dem": 0.721,
+   "sim_basis": "rating",
+   "poll_margin": null
   },
   {
    "id": "gov-AZ",
@@ -2819,10 +2817,10 @@
     "date": "2026-10-27",
     "url": "https://www.cookpolitical.com/ratings/governor-race-ratings"
    },
-   "sim_p_dem": 0.991,
+   "sim_p_dem": 0.994,
    "sim_basis": "polls+rating",
-   "poll_margin": 9.5,
-   "poll_n": 6
+   "poll_margin": 11.2,
+   "poll_n": 5
   },
   {
    "id": "gov-MD",
@@ -3576,10 +3574,9 @@
     "date": "2026-10-27",
     "url": "https://www.cookpolitical.com/ratings/governor-race-ratings"
    },
-   "sim_p_dem": 0.029,
-   "sim_basis": "polls+rating",
-   "poll_margin": -9.1,
-   "poll_n": 2
+   "sim_p_dem": 0.01,
+   "sim_basis": "rating",
+   "poll_margin": null
   },
   {
    "id": "gov-SD",
@@ -3791,10 +3788,10 @@
     "date": "2026-10-27",
     "url": "https://www.cookpolitical.com/ratings/governor-race-ratings"
    },
-   "sim_p_dem": 0.279,
+   "sim_p_dem": 0.294,
    "sim_basis": "polls+rating",
-   "poll_margin": -2.1,
-   "poll_n": 6
+   "poll_margin": -1.9,
+   "poll_n": 5
   },
   {
    "id": "gov-VT",
@@ -3850,10 +3847,9 @@
     "date": "2026-10-27",
     "url": "https://www.cookpolitical.com/ratings/governor-race-ratings"
    },
-   "sim_p_dem": 0.339,
-   "sim_basis": "polls+rating",
-   "poll_margin": 2.8,
-   "poll_n": 2
+   "sim_p_dem": 0.11,
+   "sim_basis": "rating",
+   "poll_margin": null
   },
   {
    "id": "gov-WI",
@@ -4810,7 +4806,7 @@
    "note": "expected 2026 wins, polls-as-is preset"
   },
   "house": null,
-  "built_at": "2026-12-24T21:31:52Z"
+  "built_at": "2026-12-25T01:48:37Z"
  },
  "mi_legislature": {
   "_layer": "contests",
