@@ -75,7 +75,7 @@
     "note": "expected 2026 wins, polls-as-is preset"
    },
    "house": null,
-   "built_at": "2026-12-27T21:27:03Z"
+   "built_at": "2026-12-28T01:42:48Z"
   }
  },
  "senate_2026": [
@@ -574,10 +574,10 @@
     "date": "2026-10-20",
     "url": "https://www.cookpolitical.com/ratings/senate-race-ratings"
    },
-   "sim_p_dem": 0.479,
+   "sim_p_dem": 0.498,
    "sim_basis": "polls+rating",
-   "poll_margin": -0.7,
-   "poll_n": 3
+   "poll_margin": -0.4,
+   "poll_n": 2
   },
   {
    "id": "us-senate-KS",
@@ -631,10 +631,10 @@
     "date": "2026-10-20",
     "url": "https://www.cookpolitical.com/ratings/senate-race-ratings"
    },
-   "sim_p_dem": 0.706,
+   "sim_p_dem": 0.677,
    "sim_basis": "polls+rating",
-   "poll_margin": 5.2,
-   "poll_n": 3
+   "poll_margin": 6.2,
+   "poll_n": 2
   },
   {
    "id": "us-senate-KY",
@@ -908,10 +908,10 @@
     "date": "2026-10-20",
     "url": "https://www.cookpolitical.com/ratings/senate-race-ratings"
    },
-   "sim_p_dem": 0.765,
+   "sim_p_dem": 0.708,
    "sim_basis": "polls+rating",
-   "poll_margin": 6.9,
-   "poll_n": 3
+   "poll_margin": 7.1,
+   "poll_n": 2
   },
   {
    "id": "us-senate-MN",
@@ -1797,10 +1797,9 @@
     "date": "2026-10-20",
     "url": "https://www.cookpolitical.com/ratings/senate-race-ratings"
    },
-   "sim_p_dem": 0.649,
-   "sim_basis": "polls+rating",
-   "poll_margin": 3.6,
-   "poll_n": 3
+   "sim_p_dem": 0.501,
+   "sim_basis": "rating",
+   "poll_margin": null
   },
   {
    "id": "us-senate-VA",
@@ -3025,10 +3024,9 @@
     "date": "2026-10-27",
     "url": "https://www.cookpolitical.com/ratings/governor-race-ratings"
    },
-   "sim_p_dem": 0.976,
-   "sim_basis": "polls+rating",
-   "poll_margin": 10.6,
-   "poll_n": 2
+   "sim_p_dem": 0.989,
+   "sim_basis": "rating",
+   "poll_margin": null
   },
   {
    "id": "gov-NE",
@@ -3787,10 +3785,10 @@
     "date": "2026-10-27",
     "url": "https://www.cookpolitical.com/ratings/governor-race-ratings"
    },
-   "sim_p_dem": 0.299,
+   "sim_p_dem": 0.347,
    "sim_basis": "polls+rating",
-   "poll_margin": -1.9,
-   "poll_n": 4
+   "poll_margin": -0.8,
+   "poll_n": 3
   },
   {
    "id": "gov-VT",
@@ -4805,7 +4803,7 @@
    "note": "expected 2026 wins, polls-as-is preset"
   },
   "house": null,
-  "built_at": "2026-12-27T21:27:03Z"
+  "built_at": "2026-12-28T01:42:48Z"
  },
  "mi_legislature": {
   "_layer": "contests",
