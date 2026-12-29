@@ -1,6 +1,6 @@
 {
  "_layer": "polls",
- "built_at": "2026-12-28T20:49:01Z",
+ "built_at": "2026-12-29T03:40:46Z",
  "attribution": "Polling data via VoteHub (CC BY 4.0) and the original pollsters; each row links to its publisher.",
  "records": [
   {
@@ -57794,7 +57794,7 @@
     }
    ],
    "note": "fewer than 2 polls in the window — no desk average",
-   "as_of": "2026-12-28T20:49:01Z"
+   "as_of": "2026-12-29T03:40:46Z"
   },
   "gov-CO": {
    "margin": null,
@@ -57839,7 +57839,7 @@
     }
    ],
    "note": "fewer than 2 polls in the window — no desk average",
-   "as_of": "2026-12-28T20:49:01Z"
+   "as_of": "2026-12-29T03:40:46Z"
   },
   "gov-FL": {
    "margin": null,
@@ -57884,7 +57884,7 @@
     }
    ],
    "note": "fewer than 2 polls in the window — no desk average",
-   "as_of": "2026-12-28T20:49:01Z"
+   "as_of": "2026-12-29T03:40:46Z"
   },
   "gov-GA": {
    "margin": null,
@@ -57929,11 +57929,11 @@
     }
    ],
    "note": "fewer than 2 polls in the window — no desk average",
-   "as_of": "2026-12-28T20:49:01Z"
+   "as_of": "2026-12-29T03:40:46Z"
   },
   "gov-ME": {
-   "margin": 10.7,
-   "n_polls": 4,
+   "margin": 11.6,
+   "n_polls": 3,
    "weights": {
     "half_life_days": 14,
     "lv_pref": 1.0,
@@ -57975,11 +57975,11 @@
      "note": "link only; polls via VoteHub API (CC BY 4.0)"
     }
    ],
-   "as_of": "2026-12-28T20:49:01Z"
+   "as_of": "2026-12-29T03:40:46Z"
   },
   "gov-MI": {
-   "margin": 9.1,
-   "n_polls": 2,
+   "margin": null,
+   "n_polls": 1,
    "weights": {
     "half_life_days": 14,
     "lv_pref": 1.0,
@@ -57987,9 +57987,7 @@
     "adult_weight": 0.6,
     "grade_mult": 1.0,
     "house_effects": false,
-    "min_polls": 2,
-    "internal_partisan_mult": 0.5,
-    "window_days": 60
+    "min_polls": 2
    },
    "published": [
     {
@@ -58021,7 +58019,8 @@
      "note": "link only; polls via VoteHub API (CC BY 4.0)"
     }
    ],
-   "as_of": "2026-12-28T20:49:01Z"
+   "note": "fewer than 2 polls in the window — no desk average",
+   "as_of": "2026-12-29T03:40:46Z"
   },
   "gov-MN": {
    "margin": null,
@@ -58066,56 +58065,11 @@
     }
    ],
    "note": "fewer than 2 polls in the window — no desk average",
-   "as_of": "2026-12-28T20:49:01Z"
-  },
-  "gov-NE": {
-   "margin": null,
-   "n_polls": 1,
-   "weights": {
-    "half_life_days": 14,
-    "lv_pref": 1.0,
-    "rv_weight": 0.8,
-    "adult_weight": 0.6,
-    "grade_mult": 1.0,
-    "house_effects": false,
-    "min_polls": 2
-   },
-   "published": [
-    {
-     "name": "RealClearPolling",
-     "url": "https://www.realclearpolling.com/",
-     "value": null,
-     "as_of": null,
-     "note": "link only"
-    },
-    {
-     "name": "Silver Bulletin",
-     "url": "https://www.natesilver.net/",
-     "value": null,
-     "as_of": null,
-     "note": "link only (partly paid)"
-    },
-    {
-     "name": "Decision Desk HQ / The Hill averages",
-     "url": "https://elections2026.thehill.com/",
-     "value": null,
-     "as_of": null,
-     "note": "link only"
-    },
-    {
-     "name": "VoteHub averages",
-     "url": "https://votehub.com/polls/",
-     "value": null,
-     "as_of": null,
-     "note": "link only; polls via VoteHub API (CC BY 4.0)"
-    }
-   ],
-   "note": "fewer than 2 polls in the window — no desk average",
-   "as_of": "2026-12-28T20:49:01Z"
+   "as_of": "2026-12-29T03:40:46Z"
   },
   "gov-OH": {
    "margin": 6.0,
-   "n_polls": 3,
+   "n_polls": 2,
    "weights": {
     "half_life_days": 14,
     "lv_pref": 1.0,
@@ -58157,7 +58111,7 @@
      "note": "link only; polls via VoteHub API (CC BY 4.0)"
     }
    ],
-   "as_of": "2026-12-28T20:49:01Z"
+   "as_of": "2026-12-29T03:40:46Z"
   },
   "gov-RI": {
    "margin": null,
@@ -58202,7 +58156,7 @@
     }
    ],
    "note": "fewer than 2 polls in the window — no desk average",
-   "as_of": "2026-12-28T20:49:01Z"
+   "as_of": "2026-12-29T03:40:46Z"
   },
   "gov-SC": {
    "margin": null,
@@ -58247,11 +58201,11 @@
     }
    ],
    "note": "fewer than 2 polls in the window — no desk average",
-   "as_of": "2026-12-28T20:49:01Z"
+   "as_of": "2026-12-29T03:40:46Z"
   },
   "gov-TX": {
-   "margin": -0.8,
-   "n_polls": 3,
+   "margin": null,
+   "n_polls": 1,
    "weights": {
     "half_life_days": 14,
     "lv_pref": 1.0,
@@ -58259,9 +58213,7 @@
     "adult_weight": 0.6,
     "grade_mult": 1.0,
     "house_effects": false,
-    "min_polls": 2,
-    "internal_partisan_mult": 0.5,
-    "window_days": 60
+    "min_polls": 2
    },
    "published": [
     {
@@ -58293,7 +58245,8 @@
      "note": "link only; polls via VoteHub API (CC BY 4.0)"
     }
    ],
-   "as_of": "2026-12-28T20:49:01Z"
+   "note": "fewer than 2 polls in the window — no desk average",
+   "as_of": "2026-12-29T03:40:46Z"
   },
   "gov-VT": {
    "margin": null,
@@ -58338,7 +58291,7 @@
     }
    ],
    "note": "fewer than 2 polls in the window — no desk average",
-   "as_of": "2026-12-28T20:49:01Z"
+   "as_of": "2026-12-29T03:40:46Z"
   },
   "presidential-approval": {
    "margin": -24.8,
@@ -58384,7 +58337,7 @@
      "note": "link only; polls via VoteHub API (CC BY 4.0)"
     }
    ],
-   "as_of": "2026-12-28T20:49:01Z"
+   "as_of": "2026-12-29T03:40:46Z"
   },
   "us-senate-AK": {
    "margin": null,
@@ -58429,7 +58382,7 @@
     }
    ],
    "note": "fewer than 2 polls in the window — no desk average",
-   "as_of": "2026-12-28T20:49:01Z"
+   "as_of": "2026-12-29T03:40:46Z"
   },
   "us-senate-GA": {
    "margin": null,
@@ -58474,7 +58427,7 @@
     }
    ],
    "note": "fewer than 2 polls in the window — no desk average",
-   "as_of": "2026-12-28T20:49:01Z"
+   "as_of": "2026-12-29T03:40:46Z"
   },
   "us-senate-IA": {
    "margin": -0.4,
@@ -58520,7 +58473,7 @@
      "note": "link only; polls via VoteHub API (CC BY 4.0)"
     }
    ],
-   "as_of": "2026-12-28T20:49:01Z"
+   "as_of": "2026-12-29T03:40:46Z"
   },
   "us-senate-IL": {
    "margin": null,
@@ -58565,7 +58518,7 @@
     }
    ],
    "note": "fewer than 2 polls in the window — no desk average",
-   "as_of": "2026-12-28T20:49:01Z"
+   "as_of": "2026-12-29T03:40:46Z"
   },
   "us-senate-KS": {
    "margin": 6.2,
@@ -58611,7 +58564,7 @@
      "note": "link only; polls via VoteHub API (CC BY 4.0)"
     }
    ],
-   "as_of": "2026-12-28T20:49:01Z"
+   "as_of": "2026-12-29T03:40:46Z"
   },
   "us-senate-MA": {
    "margin": null,
@@ -58656,7 +58609,7 @@
     }
    ],
    "note": "fewer than 2 polls in the window — no desk average",
-   "as_of": "2026-12-28T20:49:01Z"
+   "as_of": "2026-12-29T03:40:46Z"
   },
   "us-senate-ME": {
    "margin": 6.4,
@@ -58702,11 +58655,11 @@
      "note": "link only; polls via VoteHub API (CC BY 4.0)"
     }
    ],
-   "as_of": "2026-12-28T20:49:01Z"
+   "as_of": "2026-12-29T03:40:46Z"
   },
   "us-senate-MI": {
-   "margin": 7.1,
-   "n_polls": 2,
+   "margin": null,
+   "n_polls": 1,
    "weights": {
     "half_life_days": 14,
     "lv_pref": 1.0,
@@ -58714,9 +58667,7 @@
     "adult_weight": 0.6,
     "grade_mult": 1.0,
     "house_effects": false,
-    "min_polls": 2,
-    "internal_partisan_mult": 0.5,
-    "window_days": 60
+    "min_polls": 2
    },
    "published": [
     {
@@ -58748,7 +58699,8 @@
      "note": "link only; polls via VoteHub API (CC BY 4.0)"
     }
    ],
-   "as_of": "2026-12-28T20:49:01Z"
+   "note": "fewer than 2 polls in the window — no desk average",
+   "as_of": "2026-12-29T03:40:46Z"
   },
   "us-senate-MN": {
    "margin": 2.4,
@@ -58794,11 +58746,11 @@
      "note": "link only; polls via VoteHub API (CC BY 4.0)"
     }
    ],
-   "as_of": "2026-12-28T20:49:01Z"
+   "as_of": "2026-12-29T03:40:46Z"
   },
   "us-senate-NC": {
-   "margin": 12.4,
-   "n_polls": 2,
+   "margin": null,
+   "n_polls": 1,
    "weights": {
     "half_life_days": 14,
     "lv_pref": 1.0,
@@ -58806,9 +58758,7 @@
     "adult_weight": 0.6,
     "grade_mult": 1.0,
     "house_effects": false,
-    "min_polls": 2,
-    "internal_partisan_mult": 0.5,
-    "window_days": 60
+    "min_polls": 2
    },
    "published": [
     {
@@ -58840,11 +58790,12 @@
      "note": "link only; polls via VoteHub API (CC BY 4.0)"
     }
    ],
-   "as_of": "2026-12-28T20:49:01Z"
+   "note": "fewer than 2 polls in the window — no desk average",
+   "as_of": "2026-12-29T03:40:46Z"
   },
   "us-senate-NH": {
-   "margin": 10.7,
-   "n_polls": 2,
+   "margin": null,
+   "n_polls": 1,
    "weights": {
     "half_life_days": 14,
     "lv_pref": 1.0,
@@ -58852,9 +58803,7 @@
     "adult_weight": 0.6,
     "grade_mult": 1.0,
     "house_effects": false,
-    "min_polls": 2,
-    "internal_partisan_mult": 0.5,
-    "window_days": 60
+    "min_polls": 2
    },
    "published": [
     {
@@ -58886,7 +58835,8 @@
      "note": "link only; polls via VoteHub API (CC BY 4.0)"
     }
    ],
-   "as_of": "2026-12-28T20:49:01Z"
+   "note": "fewer than 2 polls in the window — no desk average",
+   "as_of": "2026-12-29T03:40:46Z"
   },
   "us-senate-RI": {
    "margin": null,
@@ -58931,7 +58881,7 @@
     }
    ],
    "note": "fewer than 2 polls in the window — no desk average",
-   "as_of": "2026-12-28T20:49:01Z"
+   "as_of": "2026-12-29T03:40:46Z"
   },
   "us-senate-SC": {
    "margin": null,
@@ -58976,7 +58926,7 @@
     }
    ],
    "note": "fewer than 2 polls in the window — no desk average",
-   "as_of": "2026-12-28T20:49:01Z"
+   "as_of": "2026-12-29T03:40:46Z"
   },
   "us-senate-TX": {
    "margin": null,
@@ -59021,7 +58971,7 @@
     }
    ],
    "note": "fewer than 2 polls in the window — no desk average",
-   "as_of": "2026-12-28T20:49:01Z"
+   "as_of": "2026-12-29T03:40:46Z"
   }
  },
  "dedupe_log": [
