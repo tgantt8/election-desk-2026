@@ -1,6 +1,6 @@
 {
  "_layer": "polls",
- "built_at": "2027-01-01T23:40:19Z",
+ "built_at": "2027-01-02T03:43:51Z",
  "attribution": "Polling data via VoteHub (CC BY 4.0) and the original pollsters; each row links to its publisher.",
  "records": [
   {
@@ -57751,51 +57751,6 @@
   }
  ],
  "averages": {
-  "gov-GA": {
-   "margin": null,
-   "n_polls": 1,
-   "weights": {
-    "half_life_days": 14,
-    "lv_pref": 1.0,
-    "rv_weight": 0.8,
-    "adult_weight": 0.6,
-    "grade_mult": 1.0,
-    "house_effects": false,
-    "min_polls": 2
-   },
-   "published": [
-    {
-     "name": "RealClearPolling",
-     "url": "https://www.realclearpolling.com/",
-     "value": null,
-     "as_of": null,
-     "note": "link only"
-    },
-    {
-     "name": "Silver Bulletin",
-     "url": "https://www.natesilver.net/",
-     "value": null,
-     "as_of": null,
-     "note": "link only (partly paid)"
-    },
-    {
-     "name": "Decision Desk HQ / The Hill averages",
-     "url": "https://elections2026.thehill.com/",
-     "value": null,
-     "as_of": null,
-     "note": "link only"
-    },
-    {
-     "name": "VoteHub averages",
-     "url": "https://votehub.com/polls/",
-     "value": null,
-     "as_of": null,
-     "note": "link only; polls via VoteHub API (CC BY 4.0)"
-    }
-   ],
-   "note": "fewer than 2 polls in the window — no desk average",
-   "as_of": "2027-01-01T23:40:19Z"
-  },
   "presidential-approval": {
    "margin": -24.8,
    "n_polls": 29,
@@ -57840,52 +57795,7 @@
      "note": "link only; polls via VoteHub API (CC BY 4.0)"
     }
    ],
-   "as_of": "2027-01-01T23:40:19Z"
-  },
-  "us-senate-GA": {
-   "margin": null,
-   "n_polls": 1,
-   "weights": {
-    "half_life_days": 14,
-    "lv_pref": 1.0,
-    "rv_weight": 0.8,
-    "adult_weight": 0.6,
-    "grade_mult": 1.0,
-    "house_effects": false,
-    "min_polls": 2
-   },
-   "published": [
-    {
-     "name": "RealClearPolling",
-     "url": "https://www.realclearpolling.com/",
-     "value": null,
-     "as_of": null,
-     "note": "link only"
-    },
-    {
-     "name": "Silver Bulletin",
-     "url": "https://www.natesilver.net/",
-     "value": null,
-     "as_of": null,
-     "note": "link only (partly paid)"
-    },
-    {
-     "name": "Decision Desk HQ / The Hill averages",
-     "url": "https://elections2026.thehill.com/",
-     "value": null,
-     "as_of": null,
-     "note": "link only"
-    },
-    {
-     "name": "VoteHub averages",
-     "url": "https://votehub.com/polls/",
-     "value": null,
-     "as_of": null,
-     "note": "link only; polls via VoteHub API (CC BY 4.0)"
-    }
-   ],
-   "note": "fewer than 2 polls in the window — no desk average",
-   "as_of": "2027-01-01T23:40:19Z"
+   "as_of": "2027-01-02T03:43:51Z"
   }
  },
  "dedupe_log": [
